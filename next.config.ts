@@ -10,6 +10,12 @@ const nextConfig: NextConfig = {
   turbopack: {
     rules: {
       "*.css": {
+        condition: {
+          all: [
+            { not: "foreign" },
+            { path: /globals\.css$/ },
+          ],
+        },
         loaders: ["@tailwindcss/turbopack"],
         as: "*.css",
       },
