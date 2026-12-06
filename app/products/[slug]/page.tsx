@@ -41,21 +41,21 @@ export async function generateMetadata({
 
 function ProductDetailFallback() {
   return (
-    <div className="bg-[#f8f6f1]">
-      <div className="border-b border-[#e2ddd3] bg-[#ffffff]">
+    <div className="bg-[#f7f8fa]">
+      <div className="border-b border-[#dce2ec] bg-[#ffffff]">
         <div className="mx-auto max-w-7xl px-4 py-4 sm:px-6">
-          <div className="h-4 w-64 animate-pulse bg-[#efece4]" />
+          <div className="h-4 w-64 animate-pulse bg-[#edf0f5]" />
         </div>
       </div>
       <section className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:py-14">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
-          <div className="aspect-[4/3] w-full animate-pulse border border-[#e2ddd3] bg-[#efece4] lg:col-span-6" />
+          <div className="aspect-[4/3] w-full animate-pulse border border-[#dce2ec] bg-[#edf0f5] lg:col-span-6" />
           <div className="space-y-4 lg:col-span-6">
-            <div className="h-5 w-40 animate-pulse bg-[#efece4]" />
-            <div className="h-10 w-5/6 animate-pulse bg-[#efece4]" />
-            <div className="h-4 w-2/3 animate-pulse bg-[#efece4]" />
-            <div className="h-24 w-full animate-pulse bg-[#efece4]" />
-            <div className="h-12 w-full animate-pulse bg-[#efece4]" />
+            <div className="h-5 w-40 animate-pulse bg-[#edf0f5]" />
+            <div className="h-10 w-5/6 animate-pulse bg-[#edf0f5]" />
+            <div className="h-4 w-2/3 animate-pulse bg-[#edf0f5]" />
+            <div className="h-24 w-full animate-pulse bg-[#edf0f5]" />
+            <div className="h-12 w-full animate-pulse bg-[#edf0f5]" />
           </div>
         </div>
       </section>
@@ -78,30 +78,30 @@ async function ProductDetailContent({
   const relatedProducts = getRelatedProducts(product, 4);
 
   return (
-    <div className="bg-[#f8f6f1]">
+    <div className="bg-[#f7f8fa]">
       {/* Breadcrumb Bar */}
-      <div className="border-b border-[#e2ddd3] bg-[#ffffff]">
+      <div className="border-b border-[#dce2ec] bg-[#ffffff]">
         <div className="mx-auto max-w-7xl px-4 py-4 sm:px-6">
           <nav
             aria-label="Breadcrumb"
-            className="flex flex-wrap items-center gap-2 text-xs text-[#555650]"
+            className="flex flex-wrap items-center gap-2 text-xs text-[#4a586e]"
           >
-            <Link href="/" className="hover:text-[#1a1b18]">
+            <Link href="/" className="hover:text-[#0b192c]">
               Home
             </Link>
             <ChevronRight className="h-3.5 w-3.5" />
-            <Link href="/products" className="hover:text-[#1a1b18]">
+            <Link href="/products" className="hover:text-[#0b192c]">
               Products
             </Link>
             <ChevronRight className="h-3.5 w-3.5" />
             <Link
               href={`/categories/${product.categorySlug}`}
-              className="hover:text-[#1a1b18]"
+              className="hover:text-[#0b192c]"
             >
               {product.category}
             </Link>
             <ChevronRight className="h-3.5 w-3.5" />
-            <span className="truncate font-medium text-[#1a1b18]">
+            <span className="truncate font-medium text-[#0b192c]">
               {product.name}
             </span>
           </nav>
@@ -115,20 +115,20 @@ async function ProductDetailContent({
 
       {/* Related Products */}
       {relatedProducts.length > 0 && (
-        <section className="border-t border-[#e2ddd3] bg-[#ffffff]">
+        <section className="border-t border-[#dce2ec] bg-[#ffffff]">
           <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:py-20">
-            <div className="flex items-end justify-between border-b border-[#e2ddd3] pb-5">
+            <div className="flex items-end justify-between border-b border-[#dce2ec] pb-5">
               <div>
-                <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#9b7e58]">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#d96b27]">
                   Complementary Materials
                 </p>
-                <h2 className="mt-1.5 font-display text-2xl font-medium text-[#1a1b18] sm:text-3xl">
+                <h2 className="mt-1.5 font-display text-2xl font-medium text-[#0b192c] sm:text-3xl">
                   Related Products
                 </h2>
               </div>
               <Link
                 href={`/categories/${product.categorySlug}`}
-                className="text-xs font-medium uppercase tracking-[0.14em] text-[#1d3b2d] hover:underline"
+                className="text-xs font-medium uppercase tracking-[0.14em] text-[#102a4c] hover:underline"
               >
                 More in {product.category} →
               </Link>

@@ -125,31 +125,31 @@ export function QuotationFormView() {
   // ── CONFIRMATION VIEW ─────────────────────────────────────────────────────
   if (result) {
     return (
-      <div className="mx-auto max-w-3xl border border-[#e2ddd3] bg-[#ffffff] p-8 sm:p-12">
+      <div className="mx-auto max-w-3xl border border-[#dce2ec] bg-[#ffffff] p-8 sm:p-12">
         <div className="flex items-start gap-4">
-          <div className="flex h-12 w-12 shrink-0 items-center justify-center border border-[#1d3b2d] bg-[#1d3b2d] text-[#f8f6f1]">
+          <div className="flex h-12 w-12 shrink-0 items-center justify-center border border-[#102a4c] bg-[#102a4c] text-[#f7f8fa]">
             <CheckCircle2 className="h-6 w-6" />
           </div>
           <div>
-            <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#9b7e58]">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#d96b27]">
               {result.status === "submitted_to_api"
                 ? "Quotation Request Received"
                 : "Quotation Summary Ready"}
             </p>
-            <h2 className="mt-1 font-display text-3xl font-medium text-[#1a1b18]">
+            <h2 className="mt-1 font-display text-3xl font-medium text-[#0b192c]">
               Reference: {result.referenceId}
             </h2>
           </div>
         </div>
 
-        <p className="mt-6 text-sm leading-relaxed text-[#555650]">
+        <p className="mt-6 text-sm leading-relaxed text-[#4a586e]">
           {result.message}
         </p>
 
         {/* Honest frontend status banner when no backend API is connected */}
         {result.status === "prepared_locally" && (
-          <div className="mt-5 flex items-start gap-3 border border-[#9b7e58]/40 bg-[#f4efe7] p-4 text-xs text-[#1a1b18]">
-            <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-[#9b7e58]" />
+          <div className="mt-5 flex items-start gap-3 border border-[#d96b27]/40 bg-[#fdf2e9] p-4 text-xs text-[#0b192c]">
+            <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-[#d96b27]" />
             <p className="leading-relaxed">
               <strong>Frontend Mode:</strong> No backend API endpoint is
               currently connected. Use the WhatsApp button below to send this
@@ -160,15 +160,15 @@ export function QuotationFormView() {
         )}
 
         {/* Formatted Summary Preview */}
-        <div className="mt-6 border border-[#e2ddd3] bg-[#f8f6f1] p-5">
+        <div className="mt-6 border border-[#dce2ec] bg-[#f7f8fa] p-5">
           <div className="mb-3 flex items-center justify-between">
-            <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#555650]">
+            <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#4a586e]">
               Quotation Summary
             </span>
             <button
               type="button"
               onClick={handleCopySummary}
-              className="inline-flex items-center gap-1.5 text-xs font-medium text-[#1d3b2d] hover:underline cursor-pointer"
+              className="inline-flex items-center gap-1.5 text-xs font-medium text-[#102a4c] hover:underline cursor-pointer"
             >
               {copied ? (
                 <>
@@ -183,7 +183,7 @@ export function QuotationFormView() {
               )}
             </button>
           </div>
-          <pre className="whitespace-pre-wrap font-mono text-xs leading-relaxed text-[#1a1b18]">
+          <pre className="whitespace-pre-wrap font-mono text-xs leading-relaxed text-[#0b192c]">
             {result.summaryText}
           </pre>
         </div>
@@ -194,7 +194,7 @@ export function QuotationFormView() {
             href={result.whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2.5 bg-[#1d3b2d] px-6 py-3.5 text-xs font-medium uppercase tracking-[0.16em] text-[#f8f6f1] transition-colors hover:bg-[#142b20]"
+            className="inline-flex items-center gap-2.5 bg-[#102a4c] px-6 py-3.5 text-xs font-medium uppercase tracking-[0.16em] text-[#f7f8fa] transition-colors hover:bg-[#0a1d36]"
           >
             <MessageSquare className="h-4 w-4" />
             Send via WhatsApp
@@ -203,14 +203,14 @@ export function QuotationFormView() {
           <button
             type="button"
             onClick={handleStartNew}
-            className="inline-flex items-center gap-2 border border-[#e2ddd3] bg-[#ffffff] px-5 py-3.5 text-xs font-medium uppercase tracking-[0.14em] text-[#1a1b18] transition-colors hover:border-[#1a1b18] cursor-pointer"
+            className="inline-flex items-center gap-2 border border-[#dce2ec] bg-[#ffffff] px-5 py-3.5 text-xs font-medium uppercase tracking-[0.14em] text-[#0b192c] transition-colors hover:border-[#0b192c] cursor-pointer"
           >
             Clear Cart &amp; Start New Enquiry
           </button>
 
           <Link
             href="/products"
-            className="ml-auto text-xs font-medium text-[#1d3b2d] hover:underline"
+            className="ml-auto text-xs font-medium text-[#102a4c] hover:underline"
           >
             Continue Browsing →
           </Link>
@@ -227,13 +227,13 @@ export function QuotationFormView() {
         <form
           onSubmit={handleSubmit}
           noValidate
-          className="border border-[#e2ddd3] bg-[#ffffff] p-6 sm:p-8"
+          className="border border-[#dce2ec] bg-[#ffffff] p-6 sm:p-8"
         >
-          <div className="border-b border-[#e2ddd3] pb-5">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#9b7e58]">
+          <div className="border-b border-[#dce2ec] pb-5">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#d96b27]">
               Customer &amp; Project Information
             </p>
-            <h2 className="mt-1 font-display text-2xl font-medium text-[#1a1b18]">
+            <h2 className="mt-1 font-display text-2xl font-medium text-[#0b192c]">
               Quotation Request Details
             </h2>
           </div>
@@ -253,9 +253,9 @@ export function QuotationFormView() {
             <div className="sm:col-span-1">
               <label
                 htmlFor="customerName"
-                className="block text-xs font-medium uppercase tracking-[0.12em] text-[#1a1b18]"
+                className="block text-xs font-medium uppercase tracking-[0.12em] text-[#0b192c]"
               >
-                Customer Name <span className="text-[#9b7e58]">*</span>
+                Customer Name <span className="text-[#d96b27]">*</span>
               </label>
               <input
                 id="customerName"
@@ -267,10 +267,10 @@ export function QuotationFormView() {
                   setForm((prev) => ({ ...prev, customerName: e.target.value }))
                 }
                 placeholder="Your full name"
-                className={`mt-2 w-full border bg-[#f8f6f1] px-3.5 py-3 text-sm text-[#1a1b18] focus:bg-[#ffffff] focus:outline-none ${
+                className={`mt-2 w-full border bg-[#f7f8fa] px-3.5 py-3 text-sm text-[#0b192c] focus:bg-[#ffffff] focus:outline-none ${
                   errors.customerName
                     ? "border-red-500"
-                    : "border-[#e2ddd3] focus:border-[#1d3b2d]"
+                    : "border-[#dce2ec] focus:border-[#102a4c]"
                 }`}
               />
               {errors.customerName && (
@@ -284,9 +284,9 @@ export function QuotationFormView() {
             <div className="sm:col-span-1">
               <label
                 htmlFor="phone"
-                className="block text-xs font-medium uppercase tracking-[0.12em] text-[#1a1b18]"
+                className="block text-xs font-medium uppercase tracking-[0.12em] text-[#0b192c]"
               >
-                Phone / WhatsApp Number <span className="text-[#9b7e58]">*</span>
+                Phone / WhatsApp Number <span className="text-[#d96b27]">*</span>
               </label>
               <input
                 id="phone"
@@ -298,10 +298,10 @@ export function QuotationFormView() {
                   setForm((prev) => ({ ...prev, phone: e.target.value }))
                 }
                 placeholder="+971 / +91 ..."
-                className={`mt-2 w-full border bg-[#f8f6f1] px-3.5 py-3 text-sm text-[#1a1b18] focus:bg-[#ffffff] focus:outline-none ${
+                className={`mt-2 w-full border bg-[#f7f8fa] px-3.5 py-3 text-sm text-[#0b192c] focus:bg-[#ffffff] focus:outline-none ${
                   errors.phone
                     ? "border-red-500"
-                    : "border-[#e2ddd3] focus:border-[#1d3b2d]"
+                    : "border-[#dce2ec] focus:border-[#102a4c]"
                 }`}
               />
               {errors.phone && (
@@ -313,10 +313,10 @@ export function QuotationFormView() {
             <div className="sm:col-span-1">
               <label
                 htmlFor="email"
-                className="block text-xs font-medium uppercase tracking-[0.12em] text-[#1a1b18]"
+                className="block text-xs font-medium uppercase tracking-[0.12em] text-[#0b192c]"
               >
                 Email Address{" "}
-                <span className="text-[#555650] font-normal normal-case">
+                <span className="text-[#4a586e] font-normal normal-case">
                   (Optional)
                 </span>
               </label>
@@ -329,10 +329,10 @@ export function QuotationFormView() {
                   setForm((prev) => ({ ...prev, email: e.target.value }))
                 }
                 placeholder="name@company.com"
-                className={`mt-2 w-full border bg-[#f8f6f1] px-3.5 py-3 text-sm text-[#1a1b18] focus:bg-[#ffffff] focus:outline-none ${
+                className={`mt-2 w-full border bg-[#f7f8fa] px-3.5 py-3 text-sm text-[#0b192c] focus:bg-[#ffffff] focus:outline-none ${
                   errors.email
                     ? "border-red-500"
-                    : "border-[#e2ddd3] focus:border-[#1d3b2d]"
+                    : "border-[#dce2ec] focus:border-[#102a4c]"
                 }`}
               />
               {errors.email && (
@@ -344,10 +344,10 @@ export function QuotationFormView() {
             <div className="sm:col-span-1">
               <label
                 htmlFor="companyName"
-                className="block text-xs font-medium uppercase tracking-[0.12em] text-[#1a1b18]"
+                className="block text-xs font-medium uppercase tracking-[0.12em] text-[#0b192c]"
               >
                 Company / Studio{" "}
-                <span className="text-[#555650] font-normal normal-case">
+                <span className="text-[#4a586e] font-normal normal-case">
                   (Optional)
                 </span>
               </label>
@@ -360,7 +360,7 @@ export function QuotationFormView() {
                   setForm((prev) => ({ ...prev, companyName: e.target.value }))
                 }
                 placeholder="Contractor, architect, or firm"
-                className="mt-2 w-full border border-[#e2ddd3] bg-[#f8f6f1] px-3.5 py-3 text-sm text-[#1a1b18] focus:border-[#1d3b2d] focus:bg-[#ffffff] focus:outline-none"
+                className="mt-2 w-full border border-[#dce2ec] bg-[#f7f8fa] px-3.5 py-3 text-sm text-[#0b192c] focus:border-[#102a4c] focus:bg-[#ffffff] focus:outline-none"
               />
             </div>
 
@@ -368,9 +368,9 @@ export function QuotationFormView() {
             <div className="sm:col-span-2">
               <label
                 htmlFor="location"
-                className="block text-xs font-medium uppercase tracking-[0.12em] text-[#1a1b18]"
+                className="block text-xs font-medium uppercase tracking-[0.12em] text-[#0b192c]"
               >
-                Project Location / City <span className="text-[#9b7e58]">*</span>
+                Project Location / City <span className="text-[#d96b27]">*</span>
               </label>
               <input
                 id="location"
@@ -382,10 +382,10 @@ export function QuotationFormView() {
                   setForm((prev) => ({ ...prev, location: e.target.value }))
                 }
                 placeholder="City, district, or site location"
-                className={`mt-2 w-full border bg-[#f8f6f1] px-3.5 py-3 text-sm text-[#1a1b18] focus:bg-[#ffffff] focus:outline-none ${
+                className={`mt-2 w-full border bg-[#f7f8fa] px-3.5 py-3 text-sm text-[#0b192c] focus:bg-[#ffffff] focus:outline-none ${
                   errors.location
                     ? "border-red-500"
-                    : "border-[#e2ddd3] focus:border-[#1d3b2d]"
+                    : "border-[#dce2ec] focus:border-[#102a4c]"
                 }`}
               />
               {errors.location && (
@@ -397,10 +397,10 @@ export function QuotationFormView() {
             <div className="sm:col-span-2">
               <label
                 htmlFor="requirements"
-                className="block text-xs font-medium uppercase tracking-[0.12em] text-[#1a1b18]"
+                className="block text-xs font-medium uppercase tracking-[0.12em] text-[#0b192c]"
               >
                 Additional Requirements{" "}
-                <span className="text-[#555650] font-normal normal-case">
+                <span className="text-[#4a586e] font-normal normal-case">
                   (Optional)
                 </span>
               </label>
@@ -413,21 +413,21 @@ export function QuotationFormView() {
                   setForm((prev) => ({ ...prev, requirements: e.target.value }))
                 }
                 placeholder="Preferred finishes, target delivery dates, BOQ notes, or unlisted products..."
-                className="mt-2 w-full border border-[#e2ddd3] bg-[#f8f6f1] px-3.5 py-3 text-sm text-[#1a1b18] focus:border-[#1d3b2d] focus:bg-[#ffffff] focus:outline-none"
+                className="mt-2 w-full border border-[#dce2ec] bg-[#f7f8fa] px-3.5 py-3 text-sm text-[#0b192c] focus:border-[#102a4c] focus:bg-[#ffffff] focus:outline-none"
               />
             </div>
           </div>
 
-          <div className="mt-8 border-t border-[#e2ddd3] pt-6">
+          <div className="mt-8 border-t border-[#dce2ec] pt-6">
             <button
               type="submit"
               disabled={submitting}
-              className="inline-flex w-full items-center justify-center gap-2.5 bg-[#1d3b2d] px-6 py-4 text-xs font-medium uppercase tracking-[0.18em] text-[#f8f6f1] transition-colors hover:bg-[#142b20] disabled:opacity-60 sm:w-auto cursor-pointer"
+              className="inline-flex w-full items-center justify-center gap-2.5 bg-[#102a4c] px-6 py-4 text-xs font-medium uppercase tracking-[0.18em] text-[#f7f8fa] transition-colors hover:bg-[#0a1d36] disabled:opacity-60 sm:w-auto cursor-pointer"
             >
               {submitting ? "Preparing Quotation..." : "Prepare Quotation Request"}
               <ArrowRight className="h-4 w-4" />
             </button>
-            <p className="mt-3 text-xs text-[#555650]">
+            <p className="mt-3 text-xs text-[#4a586e]">
               No payment is collected online. Submitting generates a structured
               quotation summary ready for WhatsApp dispatch or API submission.
             </p>
@@ -437,13 +437,13 @@ export function QuotationFormView() {
 
       {/* Right: Selected Products Summary */}
       <div className="lg:col-span-5">
-        <div className="border border-[#e2ddd3] bg-[#ffffff] p-6">
-          <div className="flex items-center justify-between border-b border-[#e2ddd3] pb-4">
+        <div className="border border-[#dce2ec] bg-[#ffffff] p-6">
+          <div className="flex items-center justify-between border-b border-[#dce2ec] pb-4">
             <div>
-              <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#9b7e58]">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#d96b27]">
                 Selected Materials
               </p>
-              <h2 className="mt-0.5 text-lg font-semibold text-[#1a1b18]">
+              <h2 className="mt-0.5 text-lg font-semibold text-[#0b192c]">
                 Enquiry Cart ({isHydrated ? totalItems : 0})
               </h2>
             </div>
@@ -451,7 +451,7 @@ export function QuotationFormView() {
               <button
                 type="button"
                 onClick={clearCart}
-                className="text-xs text-[#555650] underline underline-offset-2 hover:text-[#1a1b18] cursor-pointer"
+                className="text-xs text-[#4a586e] underline underline-offset-2 hover:text-[#0b192c] cursor-pointer"
               >
                 Clear all
               </button>
@@ -459,37 +459,37 @@ export function QuotationFormView() {
           </div>
 
           {!isHydrated ? (
-            <div className="py-10 text-center text-xs text-[#555650]">
+            <div className="py-10 text-center text-xs text-[#4a586e]">
               Loading your enquiry list...
             </div>
           ) : items.length === 0 ? (
             <div className="py-10 text-center">
-              <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center border border-[#e2ddd3] bg-[#f8f6f1] text-[#555650]">
+              <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center border border-[#dce2ec] bg-[#f7f8fa] text-[#4a586e]">
                 <ClipboardList className="h-5 w-5" />
               </div>
-              <p className="text-sm font-medium text-[#1a1b18]">
+              <p className="text-sm font-medium text-[#0b192c]">
                 No products selected yet
               </p>
-              <p className="mt-1.5 text-xs text-[#555650]">
+              <p className="mt-1.5 text-xs text-[#4a586e]">
                 You can still submit a general enquiry, or add specific items
                 from the catalogue first.
               </p>
               <Link
                 href="/products"
-                className="mt-5 inline-flex items-center gap-1.5 border border-[#1d3b2d] px-4 py-2 text-xs font-medium uppercase tracking-[0.14em] text-[#1d3b2d] transition-colors hover:bg-[#1d3b2d] hover:text-[#f8f6f1]"
+                className="mt-5 inline-flex items-center gap-1.5 border border-[#102a4c] px-4 py-2 text-xs font-medium uppercase tracking-[0.14em] text-[#102a4c] transition-colors hover:bg-[#102a4c] hover:text-[#f7f8fa]"
               >
                 Browse Products
                 <ArrowRight className="h-3.5 w-3.5" />
               </Link>
             </div>
           ) : (
-            <ul className="mt-4 divide-y divide-[#efece4]">
+            <ul className="mt-4 divide-y divide-[#edf0f5]">
               {items.map((item) => (
                 <li key={item.key} className="py-4 first:pt-0">
                   <div className="flex gap-3.5">
                     <Link
                       href={`/products/${item.slug}`}
-                      className="relative h-16 w-16 shrink-0 overflow-hidden border border-[#e2ddd3] bg-[#efece4]"
+                      className="relative h-16 w-16 shrink-0 overflow-hidden border border-[#dce2ec] bg-[#edf0f5]"
                     >
                       <Image
                         src={item.image}
@@ -504,7 +504,7 @@ export function QuotationFormView() {
                       <div className="flex items-start justify-between gap-2">
                         <Link
                           href={`/products/${item.slug}`}
-                          className="truncate text-sm font-medium text-[#1a1b18] hover:text-[#1d3b2d]"
+                          className="truncate text-sm font-medium text-[#0b192c] hover:text-[#102a4c]"
                         >
                           {item.name}
                         </Link>
@@ -512,30 +512,30 @@ export function QuotationFormView() {
                           type="button"
                           onClick={() => removeItem(item.key)}
                           aria-label={`Remove ${item.name}`}
-                          className="p-0.5 text-[#555650] hover:text-[#1a1b18] cursor-pointer"
+                          className="p-0.5 text-[#4a586e] hover:text-[#0b192c] cursor-pointer"
                         >
                           <Trash2 className="h-3.5 w-3.5" />
                         </button>
                       </div>
 
                       {item.variantLabel && (
-                        <p className="mt-0.5 truncate text-xs text-[#555650]">
+                        <p className="mt-0.5 truncate text-xs text-[#4a586e]">
                           {item.variantLabel}
                         </p>
                       )}
-                      <p className="mt-0.5 font-mono text-[11px] text-[#555650]">
+                      <p className="mt-0.5 font-mono text-[11px] text-[#4a586e]">
                         {item.brand} · {item.sku}
                       </p>
 
                       <div className="mt-2.5 flex items-center justify-between">
-                        <div className="inline-flex items-center border border-[#e2ddd3] bg-[#f8f6f1]">
+                        <div className="inline-flex items-center border border-[#dce2ec] bg-[#f7f8fa]">
                           <button
                             type="button"
                             onClick={() =>
                               updateQuantity(item.key, item.quantity - 1)
                             }
                             aria-label="Decrease quantity"
-                            className="flex h-7 w-7 items-center justify-center hover:bg-[#efece4] cursor-pointer"
+                            className="flex h-7 w-7 items-center justify-center hover:bg-[#edf0f5] cursor-pointer"
                           >
                             <Minus className="h-3 w-3" />
                           </button>
@@ -548,13 +548,13 @@ export function QuotationFormView() {
                               updateQuantity(item.key, item.quantity + 1)
                             }
                             aria-label="Increase quantity"
-                            className="flex h-7 w-7 items-center justify-center hover:bg-[#efece4] cursor-pointer"
+                            className="flex h-7 w-7 items-center justify-center hover:bg-[#edf0f5] cursor-pointer"
                           >
                             <Plus className="h-3 w-3" />
                           </button>
                         </div>
 
-                        <span className="text-xs font-medium text-[#1d3b2d]">
+                        <span className="text-xs font-medium text-[#102a4c]">
                           {item.unit ? `${item.quantity} × ${item.unit}` : item.priceLabel}
                         </span>
                       </div>
@@ -566,10 +566,10 @@ export function QuotationFormView() {
           )}
 
           {items.length > 0 && (
-            <div className="mt-5 border-t border-[#e2ddd3] pt-4">
+            <div className="mt-5 border-t border-[#dce2ec] pt-4">
               <Link
                 href="/products"
-                className="text-xs font-medium text-[#1d3b2d] hover:underline"
+                className="text-xs font-medium text-[#102a4c] hover:underline"
               >
                 + Add more products from catalogue
               </Link>

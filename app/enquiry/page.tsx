@@ -10,16 +10,16 @@ export const metadata: Metadata = {
 
 export default function EnquiryPage() {
   return (
-    <div className="bg-[#f8f6f1]">
-      <section className="border-b border-[#e2ddd3] bg-[#ffffff]">
+    <div className="bg-[#f7f8fa]">
+      <section className="border-b border-[#dce2ec] bg-[#ffffff]">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:py-16">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#9b7e58]">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#d96b27]">
             Trade &amp; Retail Quotation Desk
           </p>
-          <h1 className="mt-2 font-display text-3xl font-medium text-[#1a1b18] sm:text-5xl">
+          <h1 className="mt-2 font-display text-3xl font-medium text-[#0b192c] sm:text-5xl">
             Request a Quotation
           </h1>
-          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#555650] sm:text-base">
+          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#4a586e] sm:text-base">
             Review your selected materials, adjust quantities, and enter your
             contact details below. Our team will confirm availability, technical
             specifications, and project pricing.

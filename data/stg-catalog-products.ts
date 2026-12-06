@@ -21,7 +21,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "Heavy-duty forged brass quarter-turn ceramic disc angle valve with wall flange for basins, cisterns, and shattafs.",
     description:
       "Precision-machined from dezincification-resistant solid brass with a smooth 90-degree ceramic cartridge for drip-free shutoff. Supplied with a matching stainless steel wall rosette.",
-    images: ["/images/cat-sanitaryware.jpg", "/images/cat-plumbing.jpg"],
+    images: ["/images/cat-sanitaryware.webp", "/images/cat-plumbing.webp"],
     specifications: [
       { label: "Connection Size", value: "1/2\" BSP Male × 1/2\" BSP Male" },
       { label: "Body Material", value: "Forged CW617N Solid Brass" },
@@ -54,7 +54,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "Complete solid brass hand bidet spray with anti-burst 1.2m braided hose and concealed wall bracket.",
     description:
       "Ergonomic trigger-controlled bidet spray crafted from solid brass for high-pressure GCC residential and hospitality plumbing lines. Includes a kink-free stainless steel hose and wall holder.",
-    images: ["/images/cat-sanitaryware.jpg", "/images/cat-bathroom-acc.jpg"],
+    images: ["/images/cat-sanitaryware.webp", "/images/cat-bathroom-acc.webp"],
     specifications: [
       { label: "Spray Head", value: "Solid Brass with Silicone Anti-Limescale Nozzles" },
       { label: "Hose Length", value: "1200 mm Double-Interlock Stainless Steel" },
@@ -86,7 +86,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "High-pressure AISI 304 stainless steel braided flexible supply hose with non-toxic EPDM inner core.",
     description:
       "Corrosion-resistant flexible water connector engineered for washbasin mixers, water heaters, and WC cisterns. Features solid brass nickel-plated union nuts and EPDM sealing washers.",
-    images: ["/images/cat-plumbing.jpg"],
+    images: ["/images/cat-plumbing.webp"],
     specifications: [
       { label: "Outer Braid", value: "AISI 304 Stainless Steel Wire" },
       { label: "Inner Tube", value: "Potable-Grade EPDM" },
@@ -119,7 +119,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "Grade 304 stainless steel wet-area floor drain with removable hair strainer and gravity anti-odor trap.",
     description:
       "Precision-formed architectural floor drain engineered for walk-in showers, balconies, and commercial washrooms. Available in reversible tile-insert and brushed hairline grate styles.",
-    images: ["/images/cat-sanitaryware.jpg", "/images/cat-tiles.jpg"],
+    images: ["/images/cat-sanitaryware.webp", "/images/cat-tiles.webp"],
     specifications: [
       { label: "Material", value: "AISI 304 Brushed Stainless Steel (1.5 mm)" },
       { label: "Outlet Diameter", value: "50 mm / 75 mm Compatible" },
@@ -151,7 +151,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "1.5m & 2.0m double-interlock anti-twist shower hose with brass swivel cones for hand showers and utility points.",
     description:
       "Engineered to resist kinking and bursting under elevated water pressure. Smooth 360-degree swivel cone prevents hose twisting during daily residential or hotel use.",
-    images: ["/images/cat-bathroom-acc.jpg"],
+    images: ["/images/cat-bathroom-acc.webp"],
     specifications: [
       { label: "Length Options", value: "1500 mm / 2000 mm" },
       { label: "Fitting", value: "Universal G 1/2\" Brass Conical Nut" },
@@ -182,7 +182,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "Commercial-grade quarter-turn brass bib cock and cold-water pillar tap with aerator spout.",
     description:
       "Designed for utility rooms, garden points, service yards, and commercial wash areas. Features thick-walled brass casting and replaceable ceramic headwork for long service life.",
-    images: ["/images/cat-sanitaryware.jpg"],
+    images: ["/images/cat-sanitaryware.webp"],
     specifications: [
       { label: "Body Material", value: "Heavy-Duty Solid Brass" },
       { label: "Inlet Thread", value: "1/2\" BSP Male" },
@@ -213,7 +213,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "WRAS-grade full-bore brass isolation ball valve and non-rising stem gate valve for main supply lines.",
     description:
       "Built for primary potable water lines, pump rooms, and tank isolations. PTFE seats and blowout-proof stem guarantee reliable shutoff even after prolonged idle periods.",
-    images: ["/images/cat-plumbing.jpg"],
+    images: ["/images/cat-plumbing.webp"],
     specifications: [
       { label: "Pressure Class", value: "PN25 (25 bar)" },
       { label: "Body Material", value: "CW617N Forged Brass" },
@@ -247,7 +247,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "Adjustable EN 2–4 fire-rated rack-and-pinion overhead door closer with independent closing and latching valves.",
     description:
       "Engineered for commercial entryways, fire doors, and hotel corridors. Smooth thermo-constant hydraulic fluid ensures consistent closing speed across extreme ambient temperatures.",
-    images: ["/images/cat-hardware.jpg"],
+    images: ["/images/cat-hardware.webp"],
     specifications: [
       { label: "Power Size", value: "EN 2 – 4 Adjustable (Doors up to 80 kg)" },
       { label: "Certification", value: "EN 1154 & EN 1634 Fire-Rated (FD60/FD120)" },
@@ -279,7 +279,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "Corrosion-resistant solid brass body padlock with boron-alloy hardened steel shackle and 5-pin anti-pick cylinder.",
     description:
       "Built for site containers, gates, utility cabinets, and warehouse shutters. Double ball-bearing locking mechanism resists prying and pulling forces.",
-    images: ["/images/cat-hardware.jpg"],
+    images: ["/images/cat-hardware.webp"],
     specifications: [
       { label: "Body Material", value: "Solid Extruded Brass" },
       { label: "Shackle", value: "Hardened Chrome-Plated Boron Steel" },
@@ -311,7 +311,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "EN 1303 certified Euro profile cylinder with anti-drill hardened pins, master-key capability, and thumbturn option.",
     description:
       "Precision-engineered solid brass Euro profile cylinder suited for timber, aluminum, and steel architectural doors. Available in key-to-key and key-to-thumbturn configurations.",
-    images: ["/images/cat-hardware.jpg"],
+    images: ["/images/cat-hardware.webp"],
     specifications: [
       { label: "Standard", value: "EN 1303 Grade 6 Security" },
       { label: "Pins", value: "6-Pin Anti-Pick & Anti-Drill Pins" },
@@ -345,7 +345,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "High-carbon heat-treated galvanized concrete nails and bright common wire nails supplied in contractor cartons.",
     description:
       "Engineered for high penetration strength without bending in masonry, concrete blockwork, and timber shuttering. Zinc-galvanized coating prevents rust staining.",
-    images: ["/images/cat-hardware.jpg"],
+    images: ["/images/cat-hardware.webp"],
     specifications: [
       { label: "Material", value: "45# High-Carbon Steel / Q195 Wire" },
       { label: "Finish", value: "Electro-Galvanized / Bright Polished" },
@@ -377,7 +377,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "Bugle-head black phosphate drywall screws and yellow-zinc Pozi wood screws with sharp twin-fast threads.",
     description:
       "Precision-formed fasteners offering rapid driving speed and high pull-out resistance for gypsum partitions, acoustic ceilings, and architectural millwork.",
-    images: ["/images/cat-hardware.jpg"],
+    images: ["/images/cat-hardware.webp"],
     specifications: [
       { label: "Head Type", value: "Bugle Head PH2 / Countersunk PZ2" },
       { label: "Coating", value: "Black Phosphate / Yellow Zinc Plated" },
@@ -409,7 +409,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "High-density knitted HDPE shade net roll providing 75% to 90% UV sunblock and site debris containment.",
     description:
       "Engineered for harsh GCC solar exposure across scaffolding enclosures, site fencing, parking canopies, and curing protection. Reinforced eyelets resist tearing in high winds.",
-    images: ["/images/cat-safety.jpg"],
+    images: ["/images/cat-safety.webp"],
     specifications: [
       { label: "Material", value: "100% Virgin UV-Stabilized HDPE" },
       { label: "Shade Factor", value: "75% / 90% Options" },
@@ -440,7 +440,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "Tear-resistant 200 GSM laminated polyethylene tarpaulin with rust-proof aluminum grommets every 1 meter.",
     description:
       "Multi-layer waterproof covering designed to protect site materials, cement pallets, timber stacks, and equipment from rain, dust, and intense UV degradation.",
-    images: ["/images/cat-safety.jpg"],
+    images: ["/images/cat-safety.webp"],
     specifications: [
       { label: "Fabric Weight", value: "200 GSM Heavy-Duty Laminated PE" },
       { label: "Edges", value: "Heat-Sealed Rope-Reinforced Hem" },
@@ -474,7 +474,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "Impact-resistant copolymer construction bucket with calibrated volume markings, pouring spout, and 6mm steel bail handle.",
     description:
       "Designed for mixing tile adhesives, cement grout, and carrying aggregate on demanding sites without cracking under heat or impact.",
-    images: ["/images/cat-chemicals.jpg"],
+    images: ["/images/cat-chemicals.webp"],
     specifications: [
       { label: "Capacity", value: "16 Liters (Internal Litre Scale)" },
       { label: "Body", value: "Heavy-Duty Impact-Modified PP Copolymer" },
@@ -504,7 +504,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "Drop-forged Chrome-Vanadium jaw bolt cutter and 42mm ratchet PPR/PVC pipe cutter for MEP and steel-fixing crews.",
     description:
       "Precision induction-hardened cutting edges deliver clean, low-effort cuts through rebar ties, padlocks, threaded rod, and PPR/PEX plumbing pipes.",
-    images: ["/images/cat-power-tools.jpg"],
+    images: ["/images/cat-power-tools.webp"],
     specifications: [
       { label: "Blade Material", value: "Drop-Forged Cr-V Steel (HRC 58–62)" },
       { label: "Bolt Cutter Sizes", value: "18\" / 24\" / 36\"" },
@@ -534,7 +534,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "72-tooth reversible ratchet, metric sockets, hex keys, and magnetic screwdriver bits in a rugged site carry case.",
     description:
       "Comprehensive mechanical fastening kit engineered for MEP installers, HVAC technicians, and architectural hardware assembly.",
-    images: ["/images/cat-power-tools.jpg"],
+    images: ["/images/cat-power-tools.webp"],
     specifications: [
       { label: "Material", value: "Satin-Finished Chrome-Vanadium Steel" },
       { label: "Ratchet Action", value: "72-Tooth Fine Gear (5° Swing Arc)" },
@@ -564,7 +564,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "Tempered rust-free stainless steel finishing trowel and 10mm square-notched tile adhesive float with soft-grip handle.",
     description:
       "Balanced for fatigue-free plastering, microcement application, and uniform adhesive bedding of large-format porcelain slabs.",
-    images: ["/images/cat-chemicals.jpg"],
+    images: ["/images/cat-chemicals.webp"],
     specifications: [
       { label: "Blade", value: "Tempered Rust-Free Stainless Steel (280 × 120 mm)" },
       { label: "Shank", value: "Lightweight Cast Aluminum Mounting" },
@@ -594,7 +594,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "Heavy-duty heat-treated square & round-point contractor shovel with fiberglass D-grip handle and landscape shears.",
     description:
       "Built for site excavation, sand/gravel handling, and commercial landscape maintenance across residential villas and public developments.",
-    images: ["/images/cat-power-tools.jpg"],
+    images: ["/images/cat-power-tools.webp"],
     specifications: [
       { label: "Blade Material", value: "Heat-Treated 1.8 mm Carbon Steel" },
       { label: "Handle", value: "Reinforced Fiberglass Shaft with D-Grip" },
@@ -624,7 +624,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "Essential site toolkit combining pliers, adjustable wrench, utility knife, screwdrivers, hex keys, and heavy-duty tote.",
     description:
       "Curated all-in-one general maintenance and installation kit for facility teams, site supervisors, and fit-out contractors.",
-    images: ["/images/cat-power-tools.jpg"],
+    images: ["/images/cat-power-tools.webp"],
     specifications: [
       { label: "Contents", value: "Combination Pliers, Side Cutters, Wrenches, Screwdrivers, Knife" },
       { label: "Storage", value: "Water-Resistant Reinforced Canvas / Hard Case" },
@@ -654,7 +654,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "150 kg load-rated architectural aluminum ladder with non-slip ribbed rungs, spreader locks, and stabilizer bar.",
     description:
       "Lightweight yet rigid extruded aluminum construction certified to EN 131 commercial standards for electrical, painting, and ceiling installation teams.",
-    images: ["/images/cat-safety.jpg"],
+    images: ["/images/cat-safety.webp"],
     specifications: [
       { label: "Certification", value: "EN 131 Professional (150 kg Max Load)" },
       { label: "Material", value: "Anodized 6063-T5 Aluminum Alloy" },
@@ -685,7 +685,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "30m high-gear-ratio aluminum chalk line reel, blue chalk refill, and solid brass plumb bob for accurate site layout.",
     description:
       "Ensures razor-sharp reference lines for blockwork, partition walls, floor tiling grids, and suspended ceiling tracks.",
-    images: ["/images/cat-power-tools.jpg"],
+    images: ["/images/cat-power-tools.webp"],
     specifications: [
       { label: "Line Length", value: "30 m Braided Cotton/Polyester Line" },
       { label: "Rewind Ratio", value: "3:1 Planetary Fast-Rewind Gear" },
@@ -714,7 +714,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "Nylon-coated 5m/8m metric-imperial steel tape measure paired with 0.5 mm/m milled box-beam spirit level.",
     description:
       "Built for repeatable site accuracy with shock-absorbing rubberized housings and rare-earth magnetic edge on the aluminum spirit level.",
-    images: ["/images/cat-power-tools.jpg"],
+    images: ["/images/cat-power-tools.webp"],
     specifications: [
       { label: "Tape Accuracy", value: "EEC Class II (25 mm Wide Blade)" },
       { label: "Level Accuracy", value: "±0.5 mm/m (3 Acrylic Block Vials)" },
@@ -745,7 +745,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "Lint-free 9\" woven microfiber roller sleeves, heavy-duty cage frame, paint tray, and synthetic angled cutting brushes.",
     description:
       "Engineered to deliver ultra-smooth, stipple-free coverage with low-VOC matte emulsions and mineral coatings.",
-    images: ["/images/cat-paints.jpg"],
+    images: ["/images/cat-paints.webp"],
     specifications: [
       { label: "Roller Width", value: "230 mm (9\") — 10 mm Nap Microfiber" },
       { label: "Brushes Included", value: "2\" & 3\" Angled Tapered Filament Brushes" },
@@ -775,7 +775,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "Drop-forged high-carbon steel striking head bonded to a shock-absorbing fiberglass core handle.",
     description:
       "Balanced striking tools designed for carpentry, masonry chiseling, and formwork demolition with reduced wrist fatigue.",
-    images: ["/images/cat-power-tools.jpg"],
+    images: ["/images/cat-power-tools.webp"],
     specifications: [
       { label: "Head Material", value: "Drop-Forged Induction-Hardened Carbon Steel" },
       { label: "Handle", value: "Over-Molded Fiberglass with Anti-Slip Grip" },
@@ -805,7 +805,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "1.2mm deep-drawn steel tray wheelbarrow with tubular reinforced chassis and puncture-proof solid rubber wheel.",
     description:
       "Built for continuous aggregate, mortar, and brick transport on construction jobsites. Powder-coated finish resists corrosion and wet concrete abrasion.",
-    images: ["/images/cat-safety.jpg"],
+    images: ["/images/cat-safety.webp"],
     specifications: [
       { label: "Tray Capacity", value: "110 L Water / 180 kg Load Capacity" },
       { label: "Tray Thickness", value: "1.2 mm Pressed Steel" },
@@ -838,7 +838,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "Residue-free medium-tack crepe paper masking tape engineered for crisp paint lines on plaster, timber, and aluminum.",
     description:
       "Delivers clean removal up to 7 days after application without lifting fresh emulsion or leaving adhesive transfer on anodized window frames.",
-    images: ["/images/cat-paints.jpg"],
+    images: ["/images/cat-paints.webp"],
     specifications: [
       { label: "Roll Length", value: "50 m" },
       { label: "Widths", value: "24 mm / 36 mm / 48 mm" },
@@ -869,7 +869,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "BS/EN 751-3 compliant high-density PTFE tape for leak-proof sealing of brass, stainless, and PPR threaded plumbing joints.",
     description:
       "Non-shredding, chemically inert fluoropolymer tape designed for hot and cold potable water, HVAC lines, and high-pressure sanitary fittings.",
-    images: ["/images/cat-plumbing.jpg"],
+    images: ["/images/cat-plumbing.webp"],
     specifications: [
       { label: "Density", value: "0.35 g/cm³ High-Density Virgin PTFE" },
       { label: "Dimensions", value: "12 mm × 0.1 mm × 12 m / 19 mm × 15 m" },
@@ -900,7 +900,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "Low-modulus neutral-cure sanitary & glazing silicone with mold resistance and ±25% movement accommodation.",
     description:
       "Non-corrosive neutral oxime silicone ideal for sealing sanitaryware, aluminum curtain walls, stone vanity joints, and wet-area perimeters without staining natural stone.",
-    images: ["/images/cat-chemicals.jpg"],
+    images: ["/images/cat-chemicals.webp"],
     specifications: [
       { label: "Cartridge Volume", value: "300 ml Standard Cartridge" },
       { label: "Cure System", value: "Neutral Alkoxy (Low Odor, Non-Corrosive)" },
@@ -932,7 +932,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "Conformable 10-mil PVC anti-corrosion wrapping tape protecting buried pipes, conduits, and chilled-water HVAC insulation.",
     description:
       "Formulated with pressure-sensitive rubber adhesive to seal underground steel/copper pipes and outdoor AC copper lines against moisture, salt, and UV degradation.",
-    images: ["/images/cat-plumbing.jpg"],
+    images: ["/images/cat-plumbing.webp"],
     specifications: [
       { label: "Thickness", value: "0.25 mm (10 mil)" },
       { label: "Dimensions", value: "50 mm × 30 m / 100 mm × 30 m" },
@@ -964,7 +964,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "Energy-efficient copper-wound ceiling fan and ultra-quiet ceiling-mounted bathroom exhaust fan with backdraft shutter.",
     description:
       "Engineered for continuous tropical and GCC climate operation with double ball-bearing motors, minimal acoustic footprint, and crisp matte finishes.",
-    images: ["/images/cat-electricals.jpg"],
+    images: ["/images/cat-electricals.webp"],
     specifications: [
       { label: "Motor", value: "100% Copper Winding / Brushless DC Option" },
       { label: "Voltage", value: "220–240V AC / 50–60Hz" },
@@ -996,7 +996,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "Self-priming peripheral & multistage domestic water pump with electronic dry-run pressure controller.",
     description:
       "Maintains steady water pressure across multi-storey villas, roof tanks, and commercial washrooms. Features thermally protected copper motor and anti-jamming brass impeller.",
-    images: ["/images/cat-plumbing.jpg", "/images/cat-electricals.jpg"],
+    images: ["/images/cat-plumbing.webp", "/images/cat-electricals.webp"],
     specifications: [
       { label: "Power Options", value: "0.75 HP / 1.0 HP / 1.5 HP" },
       { label: "Max Head", value: "Up to 48 m" },
@@ -1029,7 +1029,7 @@ export const STG_EXTENDED_PRODUCTS: Product[] = [
       "Water-resistant full-grain leather safety boots with 200J steel toe cap, anti-penetration midsole, and SRC oil-resistant sole.",
     description:
       "Designed for all-day jobsite protection and comfort across civil, MEP, and industrial warehousing environments. Dual-density PU outsole absorbs heel shock on concrete slabs.",
-    images: ["/images/cat-safety.jpg"],
+    images: ["/images/cat-safety.webp"],
     specifications: [
       { label: "Standard", value: "EN ISO 20345:2011 — S3 SRC" },
       { label: "Toe Cap", value: "200 Joule Impact-Resistant Steel" },

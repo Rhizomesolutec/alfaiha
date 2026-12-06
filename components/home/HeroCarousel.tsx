@@ -14,25 +14,25 @@ interface HeroSlide {
 
 const HERO_SLIDES: HeroSlide[] = [
   {
-    src: "/images/hero-architecture.jpg",
+    src: "/images/hero-architecture.webp",
     alt: "ALFAIHA architectural building materials showroom",
     tag: "Architectural Showroom",
     indexLabel: "01",
   },
   {
-    src: "/images/hero-sanitaryware.jpg",
+    src: "/images/hero-sanitaryware.webp",
     alt: "Luxury architectural sanitaryware and brushed bronze brassware",
     tag: "Sanitaryware & Brassware",
     indexLabel: "02",
   },
   {
-    src: "/images/cat-hardware.jpg",
+    src: "/images/cat-hardware.webp",
     alt: "Solid brushed bronze door hardware and architectural ironmongery",
     tag: "Architectural Ironmongery",
     indexLabel: "03",
   },
   {
-    src: "/images/cat-tiles.jpg",
+    src: "/images/cat-tiles.webp",
     alt: "Curated natural stone and rectified porcelain material palette",
     tag: "Porcelain & Stone",
     indexLabel: "04",
@@ -59,7 +59,7 @@ export function HeroCarousel() {
     <section
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
-      className="relative flex min-h-[70vh] items-center overflow-hidden border-b border-[#e2ddd3] bg-[#1a1b18] text-[#f8f6f1] sm:min-h-[85vh]"
+      className="relative flex min-h-[70vh] items-center overflow-hidden border-b border-[#dce2ec] bg-[#0b192c] text-[#f7f8fa] sm:min-h-[85vh]"
     >
       {/* Horizontal Sliding Image Track */}
       <div className="absolute inset-0 overflow-hidden">
@@ -87,30 +87,30 @@ export function HeroCarousel() {
         </div>
 
         {/* Architectural Scrims */}
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#1a1b18]/65 via-[#1a1b18]/30 to-[#1a1b18]/75" />
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#1a1b18]/85 via-[#1a1b18]/45 to-transparent" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#0b192c]/65 via-[#0b192c]/30 to-[#0b192c]/75" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0b192c]/85 via-[#0b192c]/45 to-transparent" />
       </div>
 
       {/* Hero Foreground Content — Minimal & spacious on mobile, rich on desktop */}
       <div className="relative z-10 mx-auto w-full max-w-7xl px-5 pt-28 pb-20 sm:px-6 sm:pt-36 sm:pb-24 lg:pt-40 lg:pb-28">
         <div className="max-w-xl lg:max-w-2xl">
-          <p className="text-[10px] font-medium uppercase tracking-[0.26em] text-[#f8f6f1]/85 sm:inline-flex sm:items-center sm:gap-2 sm:border sm:border-[#f8f6f1]/25 sm:bg-[#1a1b18]/45 sm:px-3.5 sm:py-1.5 sm:text-[11px] sm:tracking-[0.22em] sm:backdrop-blur-xs">
+          <p className="text-[10px] font-medium uppercase tracking-[0.26em] text-[#f7f8fa]/85 sm:inline-flex sm:items-center sm:gap-2 sm:border sm:border-[#f7f8fa]/25 sm:bg-[#0b192c]/45 sm:px-3.5 sm:py-1.5 sm:text-[11px] sm:tracking-[0.22em] sm:backdrop-blur-xs">
             <span className="sm:hidden">ALFAIHA · Building Materials</span>
             <span className="hidden sm:inline">
               ALFAIHA · Architectural Materials &amp; Trade Supply
             </span>
           </p>
 
-          <h1 className="mt-3.5 font-display text-[34px] font-medium leading-[1.1] tracking-tight text-[#f8f6f1] sm:mt-6 sm:text-5xl lg:text-[64px]">
+          <h1 className="mt-3.5 font-display text-[34px] font-medium leading-[1.1] tracking-tight text-[#f7f8fa] sm:mt-6 sm:text-5xl lg:text-[64px]">
             Everything You Need to Build Better.
           </h1>
 
           {/* Concise 1-sentence subtitle on mobile; full architectural overview on sm+ */}
-          <p className="mt-3.5 max-w-sm text-sm leading-relaxed text-[#f8f6f1]/82 sm:hidden">
+          <p className="mt-3.5 max-w-sm text-sm leading-relaxed text-[#f7f8fa]/82 sm:hidden">
             Curated sanitaryware, ironmongery, tools &amp; architectural
             finishes for modern projects.
           </p>
-          <p className="mt-6 hidden max-w-xl text-base leading-relaxed text-[#f8f6f1]/85 sm:block sm:text-lg">
+          <p className="mt-6 hidden max-w-xl text-base leading-relaxed text-[#f7f8fa]/85 sm:block sm:text-lg">
             Discover a curated catalogue of sanitaryware, ironmongery, hardware,
             hand &amp; power tools, electricals, chemicals, safety gear, and
             architectural finishes — built for effortless specification and
@@ -121,14 +121,14 @@ export function HeroCarousel() {
           <div className="mt-6 flex flex-wrap items-center gap-4 sm:mt-9 sm:gap-3.5">
             <Link
               href="/products"
-              className="inline-flex items-center justify-center gap-2.5 bg-[#1d3b2d] px-6 py-3.5 text-xs font-medium uppercase tracking-[0.18em] text-[#f8f6f1] transition-colors hover:bg-[#142b20] sm:px-7 sm:py-4"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#d96b27] px-6 py-3.5 text-xs font-semibold uppercase tracking-[0.18em] text-[#ffffff] shadow-[0_12px_28px_-10px_rgba(217,107,39,0.55)] transition-colors hover:bg-[#b85418] sm:px-7 sm:py-4"
             >
               Explore Products
               <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
               href="/enquiry"
-              className="inline-flex items-center justify-center gap-1.5 text-xs font-medium uppercase tracking-[0.16em] text-[#f8f6f1]/90 underline decoration-[#9b7e58] underline-offset-8 transition-colors hover:text-[#ffffff] sm:border sm:border-[#f8f6f1]/45 sm:bg-[#1a1b18]/35 sm:px-7 sm:py-4 sm:no-underline sm:backdrop-blur-xs sm:hover:border-[#f8f6f1] sm:hover:bg-[#f8f6f1] sm:hover:text-[#1a1b18]"
+              className="inline-flex items-center justify-center gap-1.5 text-xs font-medium uppercase tracking-[0.16em] text-[#f7f8fa]/90 underline decoration-[#d96b27] underline-offset-8 transition-colors hover:text-[#ffffff] sm:border sm:border-[#f7f8fa]/45 sm:bg-[#0b192c]/35 sm:px-7 sm:py-4 sm:no-underline sm:backdrop-blur-xs sm:hover:border-[#f7f8fa] sm:hover:bg-[#f7f8fa] sm:hover:text-[#0b192c]"
             >
               Request Quote
             </Link>
@@ -137,13 +137,13 @@ export function HeroCarousel() {
       </div>
 
       {/* Minimal Bottom Slide Indicator Bar */}
-      <div className="absolute inset-x-0 bottom-0 z-10 border-t border-[#f8f6f1]/15 bg-[#1a1b18]/30 backdrop-blur-xs">
+      <div className="absolute inset-x-0 bottom-0 z-10 border-t border-[#f7f8fa]/15 bg-[#0b192c]/30 backdrop-blur-xs">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3 sm:px-6 sm:py-3.5">
-          <div className="flex items-center gap-3 text-[11px] uppercase tracking-[0.18em] text-[#f8f6f1]/90">
-            <span className="font-mono text-[#9b7e58]">
+          <div className="flex items-center gap-3 text-[11px] uppercase tracking-[0.18em] text-[#f7f8fa]/90">
+            <span className="font-mono text-[#d96b27]">
               {currentSlide.indexLabel} / 0{HERO_SLIDES.length}
             </span>
-            <span className="hidden text-[#f8f6f1]/35 sm:inline">|</span>
+            <span className="hidden text-[#f7f8fa]/35 sm:inline">|</span>
             <span className="hidden sm:inline">{currentSlide.tag}</span>
           </div>
 
@@ -164,8 +164,8 @@ export function HeroCarousel() {
                   onClick={() => setActiveIndex(idx)}
                   className={`h-1 transition-all duration-300 cursor-pointer ${
                     isActive
-                      ? "w-8 sm:w-10 bg-[#f8f6f1]"
-                      : "w-4 sm:w-5 bg-[#f8f6f1]/35 hover:bg-[#f8f6f1]/65"
+                      ? "w-8 sm:w-10 bg-[#d96b27]"
+                      : "w-4 sm:w-5 bg-[#f7f8fa]/35 hover:bg-[#f7f8fa]/65"
                   }`}
                 />
               );

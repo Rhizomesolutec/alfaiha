@@ -38,7 +38,7 @@ export const DEMO_INSTAGRAM_POSTS: InstagramPost[] = [
   {
     id: "ig-01",
     handle: ALFAIHA_INSTAGRAM_HANDLE,
-    image: "/images/hero-architecture.jpg",
+    image: "/images/hero-architecture.webp",
     caption:
       "Morning light across our warm travertine and brushed bronze specification gallery. Curated material boards ready for studio consultations.",
     location: "ALFAIHA Showroom",
@@ -50,7 +50,7 @@ export const DEMO_INSTAGRAM_POSTS: InstagramPost[] = [
   {
     id: "ig-02",
     handle: ALFAIHA_INSTAGRAM_HANDLE,
-    image: "/images/hero-sanitaryware.jpg",
+    image: "/images/hero-sanitaryware.webp",
     caption:
       "Concealed PVD brushed bronze basin mixers paired with honed limestone vanities for a private coastal villa handover.",
     location: "Villa Handover",
@@ -62,7 +62,7 @@ export const DEMO_INSTAGRAM_POSTS: InstagramPost[] = [
   {
     id: "ig-03",
     handle: ALFAIHA_INSTAGRAM_HANDLE,
-    image: "/images/cat-hardware.jpg",
+    image: "/images/cat-hardware.webp",
     caption:
       "Tactile precision: solid brass architectural lever handles, 3D concealed hinges, and EN-certified mortise locksets.",
     location: "Ironmongery Desk",
@@ -74,7 +74,7 @@ export const DEMO_INSTAGRAM_POSTS: InstagramPost[] = [
   {
     id: "ig-04",
     handle: ALFAIHA_INSTAGRAM_HANDLE,
-    image: "/images/cat-tiles.jpg",
+    image: "/images/cat-tiles.webp",
     caption:
       "Comparing vein-cut Roman travertine porcelain slabs with matte basalt exterior pavers for seamless indoor-outdoor transitions.",
     location: "Material Library",
@@ -86,7 +86,7 @@ export const DEMO_INSTAGRAM_POSTS: InstagramPost[] = [
   {
     id: "ig-05",
     handle: ALFAIHA_INSTAGRAM_HANDLE,
-    image: "/images/cat-electricals.jpg",
+    image: "/images/cat-electricals.webp",
     caption:
       "Quiet ceilings and clean wall planes: deep-baffle anti-glare LED downlights alongside ultra-slim brushed aluminum switch plates.",
     location: "Lighting Studio",
@@ -98,7 +98,7 @@ export const DEMO_INSTAGRAM_POSTS: InstagramPost[] = [
   {
     id: "ig-06",
     handle: ALFAIHA_INSTAGRAM_HANDLE,
-    image: "/images/cat-bathroom-acc.jpg",
+    image: "/images/cat-bathroom-acc.webp",
     caption:
       "Finish continuity down to the final detail — matching brushed bronze towel rails, robe hooks, and honed stone dispensers.",
     location: "Hospitality Suite",

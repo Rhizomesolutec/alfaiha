@@ -67,8 +67,8 @@ export function Navbar({ categories }: NavbarProps) {
         isHomePage ? "fixed top-0 inset-x-0" : "sticky top-0"
       } z-40 transition-all duration-300 ease-out ${
         isTransparentHeroMode
-          ? "border-b border-[#f8f6f1]/15 bg-[#1a1b18]/25 backdrop-blur-sm"
-          : "border-b border-[#e2ddd3] bg-[#ffffff]/96 shadow-[0_10px_30px_-18px_rgba(26,27,24,0.18)] backdrop-blur-md"
+          ? "border-b border-[#f7f8fa]/15 bg-[#0b192c]/25 backdrop-blur-sm"
+          : "border-b border-[#dce2ec] bg-[#ffffff]/96 shadow-[0_10px_30px_-18px_rgba(11,25,44,0.18)] backdrop-blur-md"
       }`}
     >
       {/* Main navigation row */}
@@ -81,7 +81,7 @@ export function Navbar({ categories }: NavbarProps) {
         <Link
           href="/"
           aria-label="ALFAIHA Home"
-          className="shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1d3b2d]"
+          className="shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#102a4c]"
         >
           <AlfaihaLogo
             variant={isTransparentHeroMode ? "light" : "dark"}
@@ -101,7 +101,7 @@ export function Navbar({ categories }: NavbarProps) {
           <div className="relative flex w-full items-center">
             <Search
               className={`pointer-events-none absolute left-3.5 h-4 w-4 transition-colors ${
-                isTransparentHeroMode ? "text-[#f8f6f1]/70" : "text-[#555650]"
+                isTransparentHeroMode ? "text-[#f7f8fa]/70" : "text-[#4a586e]"
               }`}
             />
             <input
@@ -112,8 +112,8 @@ export function Navbar({ categories }: NavbarProps) {
               placeholder="Search sanitaryware, hardware, SKU, brand..."
               className={`w-full border py-2.5 pl-10 pr-4 text-sm transition-all focus:outline-none ${
                 isTransparentHeroMode
-                  ? "border-[#f8f6f1]/25 bg-[#ffffff]/12 text-[#f8f6f1] placeholder:text-[#f8f6f1]/65 focus:border-[#f8f6f1]/65 focus:bg-[#ffffff]/18"
-                  : "border-[#e2ddd3] bg-[#f8f6f1] text-[#1a1b18] placeholder:text-[#555650]/70 focus:border-[#1d3b2d] focus:bg-[#ffffff]"
+                  ? "border-[#f7f8fa]/25 bg-[#ffffff]/12 text-[#f7f8fa] placeholder:text-[#f7f8fa]/65 focus:border-[#f7f8fa]/65 focus:bg-[#ffffff]/18"
+                  : "border-[#dce2ec] bg-[#f7f8fa] text-[#0b192c] placeholder:text-[#4a586e]/70 focus:border-[#102a4c] focus:bg-[#ffffff]"
               }`}
             />
           </div>
@@ -136,10 +136,10 @@ export function Navbar({ categories }: NavbarProps) {
               aria-expanded={categoriesOpen}
               className={`inline-flex items-center gap-1 py-2 text-xs font-medium uppercase tracking-[0.14em] transition-colors cursor-pointer ${
                 isTransparentHeroMode
-                  ? "text-[#f8f6f1]/90 hover:text-[#ffffff]"
+                  ? "text-[#f7f8fa]/90 hover:text-[#ffffff]"
                   : pathname.startsWith("/categories")
-                    ? "text-[#1d3b2d]"
-                    : "text-[#1a1b18] hover:text-[#1d3b2d]"
+                    ? "text-[#102a4c]"
+                    : "text-[#0b192c] hover:text-[#102a4c]"
               }`}
             >
               Categories
@@ -152,15 +152,15 @@ export function Navbar({ categories }: NavbarProps) {
 
             {categoriesOpen && (
               <div className="absolute right-0 top-full pt-2 w-[560px]">
-                <div className="border border-[#e2ddd3] bg-[#ffffff] p-5 shadow-2xl">
-                  <div className="mb-3 flex items-center justify-between border-b border-[#e2ddd3] pb-2.5">
-                    <span className="text-[11px] font-medium uppercase tracking-[0.18em] text-[#9b7e58]">
+                <div className="border border-[#dce2ec] bg-[#ffffff] p-5 shadow-2xl">
+                  <div className="mb-3 flex items-center justify-between border-b border-[#dce2ec] pb-2.5">
+                    <span className="text-[11px] font-medium uppercase tracking-[0.18em] text-[#d96b27]">
                       Product Categories
                     </span>
                     <Link
                       href="/categories"
                       onClick={() => setCategoriesOpen(false)}
-                      className="inline-flex items-center gap-1 text-xs font-medium text-[#1d3b2d] hover:underline"
+                      className="inline-flex items-center gap-1 text-xs font-medium text-[#102a4c] hover:underline"
                     >
                       View all
                       <ArrowUpRight className="h-3.5 w-3.5" />
@@ -172,12 +172,12 @@ export function Navbar({ categories }: NavbarProps) {
                         key={cat.id}
                         href={`/categories/${cat.slug}`}
                         onClick={() => setCategoriesOpen(false)}
-                        className="group flex items-center justify-between py-1.5 text-sm text-[#1a1b18] transition-colors hover:text-[#1d3b2d]"
+                        className="group flex items-center justify-between py-1.5 text-sm text-[#0b192c] transition-colors hover:text-[#102a4c]"
                       >
                         <span className="transition-transform group-hover:translate-x-0.5">
                           {cat.name}
                         </span>
-                        <span className="font-mono text-[11px] text-[#555650]">
+                        <span className="font-mono text-[11px] text-[#4a586e]">
                           {cat.productCount}
                         </span>
                       </Link>
@@ -200,10 +200,10 @@ export function Navbar({ categories }: NavbarProps) {
                   href={item.href}
                   className={`py-2 text-xs font-medium uppercase tracking-[0.14em] transition-colors ${
                     isTransparentHeroMode
-                      ? "text-[#f8f6f1]/90 hover:text-[#ffffff]"
+                      ? "text-[#f7f8fa]/90 hover:text-[#ffffff]"
                       : active
-                        ? "text-[#1d3b2d] underline decoration-[#9b7e58] underline-offset-8"
-                        : "text-[#1a1b18] hover:text-[#1d3b2d]"
+                        ? "text-[#102a4c] underline decoration-[#d96b27] underline-offset-8"
+                        : "text-[#0b192c] hover:text-[#102a4c]"
                   }`}
                 >
                   {item.label}
@@ -220,8 +220,8 @@ export function Navbar({ categories }: NavbarProps) {
             aria-label={`Open enquiry cart with ${totalItems} items`}
             className={`inline-flex items-center gap-2 border px-3.5 py-2 text-xs font-medium uppercase tracking-[0.12em] transition-all cursor-pointer ${
               isTransparentHeroMode
-                ? "border-[#f8f6f1]/45 bg-[#ffffff]/10 text-[#f8f6f1] hover:border-[#f8f6f1] hover:bg-[#f8f6f1] hover:text-[#1a1b18]"
-                : "border-[#1d3b2d] bg-[#ffffff] text-[#1d3b2d] hover:bg-[#1d3b2d] hover:text-[#f8f6f1]"
+                ? "border-[#f7f8fa]/45 bg-[#ffffff]/10 text-[#f7f8fa] hover:border-[#f7f8fa] hover:bg-[#f7f8fa] hover:text-[#0b192c]"
+                : "border-[#102a4c] bg-[#ffffff] text-[#102a4c] hover:bg-[#102a4c] hover:text-[#f7f8fa]"
             }`}
           >
             <ClipboardList className="h-4 w-4" />
@@ -229,8 +229,8 @@ export function Navbar({ categories }: NavbarProps) {
             <span
               className={`inline-flex min-w-5 h-5 items-center justify-center px-1 font-mono text-[11px] font-semibold ${
                 isTransparentHeroMode
-                  ? "bg-[#f8f6f1] text-[#1a1b18]"
-                  : "bg-[#efece4] text-[#1a1b18]"
+                  ? "bg-[#f7f8fa] text-[#0b192c]"
+                  : "bg-[#edf0f5] text-[#0b192c]"
               }`}
             >
               {isHydrated ? totalItems : 0}
@@ -244,8 +244,8 @@ export function Navbar({ categories }: NavbarProps) {
             aria-expanded={mobileOpen}
             className={`inline-flex h-9 w-9 items-center justify-center border transition-colors lg:hidden cursor-pointer ${
               isTransparentHeroMode
-                ? "border-[#f8f6f1]/40 bg-[#ffffff]/10 text-[#f8f6f1]"
-                : "border-[#e2ddd3] bg-[#ffffff] text-[#1a1b18]"
+                ? "border-[#f7f8fa]/40 bg-[#ffffff]/10 text-[#f7f8fa]"
+                : "border-[#dce2ec] bg-[#ffffff] text-[#0b192c]"
             }`}
           >
             {mobileOpen ? (
@@ -259,13 +259,13 @@ export function Navbar({ categories }: NavbarProps) {
 
       {/* Secondary Category Ribbon (Desktop — appears cleanly when scrolled on Home, or always on inner pages) */}
       <div
-        className={`hidden overflow-hidden border-t border-[#e2ddd3]/80 bg-[#ffffff] transition-all duration-300 lg:block ${
+        className={`hidden overflow-hidden border-t border-[#dce2ec]/80 bg-[#ffffff] transition-all duration-300 lg:block ${
           isTransparentHeroMode
             ? "max-h-0 border-t-0 opacity-0"
             : "max-h-12 opacity-100"
         }`}
       >
-        <div className="mx-auto flex max-w-7xl items-center gap-6 overflow-x-auto px-6 py-2.5 text-xs text-[#555650] no-scrollbar">
+        <div className="mx-auto flex max-w-7xl items-center gap-6 overflow-x-auto px-6 py-2.5 text-xs text-[#4a586e] no-scrollbar">
           {categories.slice(0, 8).map((cat) => {
             const active = pathname === `/categories/${cat.slug}`;
             return (
@@ -274,8 +274,8 @@ export function Navbar({ categories }: NavbarProps) {
                 href={`/categories/${cat.slug}`}
                 className={`shrink-0 transition-colors ${
                   active
-                    ? "font-medium text-[#1d3b2d]"
-                    : "hover:text-[#1a1b18]"
+                    ? "font-medium text-[#102a4c]"
+                    : "hover:text-[#0b192c]"
                 }`}
               >
                 {cat.name}
@@ -284,7 +284,7 @@ export function Navbar({ categories }: NavbarProps) {
           })}
           <Link
             href="/categories"
-            className="ml-auto shrink-0 font-medium text-[#1d3b2d] hover:underline"
+            className="ml-auto shrink-0 font-medium text-[#102a4c] hover:underline"
           >
             All Categories →
           </Link>
@@ -293,16 +293,16 @@ export function Navbar({ categories }: NavbarProps) {
 
       {/* Mobile Navigation Drawer */}
       {mobileOpen && (
-        <div className="border-t border-[#e2ddd3] bg-[#ffffff] px-4 py-5 lg:hidden max-h-[80vh] overflow-y-auto">
+        <div className="border-t border-[#dce2ec] bg-[#ffffff] px-4 py-5 lg:hidden max-h-[80vh] overflow-y-auto">
           <form onSubmit={handleSearchSubmit} role="search" className="mb-5">
             <div className="relative flex items-center">
-              <Search className="pointer-events-none absolute left-3.5 h-4 w-4 text-[#555650]" />
+              <Search className="pointer-events-none absolute left-3.5 h-4 w-4 text-[#4a586e]" />
               <input
                 type="search"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search products, SKU, brands..."
-                className="w-full border border-[#e2ddd3] bg-[#f8f6f1] py-2.5 pl-10 pr-4 text-sm text-[#1a1b18] focus:border-[#1d3b2d] focus:outline-none"
+                className="w-full border border-[#dce2ec] bg-[#f7f8fa] py-2.5 pl-10 pr-4 text-sm text-[#0b192c] focus:border-[#102a4c] focus:outline-none"
               />
             </div>
           </form>
@@ -313,7 +313,7 @@ export function Navbar({ categories }: NavbarProps) {
                 key={link.href}
                 href={link.href}
                 onClick={() => setMobileOpen(false)}
-                className="block border-b border-[#efece4] py-3 text-sm font-medium uppercase tracking-[0.14em] text-[#1a1b18]"
+                className="block border-b border-[#edf0f5] py-3 text-sm font-medium uppercase tracking-[0.14em] text-[#0b192c]"
               >
                 {link.label}
               </Link>
@@ -321,14 +321,14 @@ export function Navbar({ categories }: NavbarProps) {
             <Link
               href="/enquiry"
               onClick={() => setMobileOpen(false)}
-              className="block border-b border-[#efece4] py-3 text-sm font-medium uppercase tracking-[0.14em] text-[#1d3b2d]"
+              className="block border-b border-[#edf0f5] py-3 text-sm font-medium uppercase tracking-[0.14em] text-[#102a4c]"
             >
               Request Quotation ({isHydrated ? totalItems : 0})
             </Link>
           </nav>
 
           <div className="mt-5">
-            <p className="mb-2.5 text-[11px] font-medium uppercase tracking-[0.18em] text-[#9b7e58]">
+            <p className="mb-2.5 text-[11px] font-medium uppercase tracking-[0.18em] text-[#d96b27]">
               Browse Categories
             </p>
             <div className="grid grid-cols-2 gap-2">
@@ -337,7 +337,7 @@ export function Navbar({ categories }: NavbarProps) {
                   key={cat.id}
                   href={`/categories/${cat.slug}`}
                   onClick={() => setMobileOpen(false)}
-                  className="border border-[#e2ddd3] bg-[#f8f6f1] px-3 py-2 text-xs text-[#1a1b18]"
+                  className="border border-[#dce2ec] bg-[#f7f8fa] px-3 py-2 text-xs text-[#0b192c]"
                 >
                   {cat.name}
                 </Link>

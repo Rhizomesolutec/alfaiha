@@ -41,7 +41,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} ${cormorant.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-[#f8f6f1] text-[#1a1b18]">
+      <body className="min-h-full flex flex-col bg-[#f7f8fa] text-[#0b192c]">
         <EnquiryProvider>
           <Navbar categories={categories} />
           <main className="flex-1 overflow-x-clip">{children}</main>

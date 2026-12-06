@@ -25,44 +25,64 @@ export function BrandCard({ brand, className = "" }: BrandCardProps) {
   return (
     <Link
       href={`/products?brand=${brand.slug}`}
-      className={`group relative flex flex-col justify-between overflow-hidden border border-[#e2ddd3] bg-[#ffffff] p-6 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#1d3b2d]/60 hover:shadow-[0_14px_34px_-18px_rgba(26,27,24,0.22)] ${className}`}
+      className={`group relative flex flex-col overflow-hidden border border-[#e6dfd6] bg-[#ffffff] shadow-[0_10px_30px_-20px_rgba(11,25,44,0.16)] transition-all duration-300 hover:-translate-y-1 hover:border-[#d96b27]/70 hover:shadow-[0_22px_44px_-20px_rgba(217,107,39,0.22)] ${className}`}
     >
-      {/* Top architectural bronze-to-green hairline accent */}
-      <span
-        aria-hidden="true"
-        className="absolute inset-x-0 top-0 h-[2px] bg-[#e2ddd3] transition-colors duration-300 group-hover:bg-[#1d3b2d]"
-      />
+      {/* Top Champagne-Ivory Emblem Showcase Band */}
+      <div className="relative flex h-32 flex-col justify-between overflow-hidden border-b border-[#efe7dc] bg-gradient-to-br from-[#ffffff] via-[#fdf7f0] to-[#f6eadc] p-5">
+        {/* Top fine copper-orange accent bar */}
+        <span
+          aria-hidden="true"
+          className="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-[#d96b27]/55 to-transparent transition-all duration-300 group-hover:via-[#d96b27]"
+        />
 
-      {/* Header: Monogram Crest + Origin Tag */}
-      <div className="flex items-start justify-between gap-3">
-        <div className="flex h-11 w-11 items-center justify-center border border-[#e2ddd3] bg-[#f8f6f1] font-mono text-xs font-semibold tracking-[0.14em] text-[#1d3b2d] transition-colors duration-300 group-hover:border-[#1d3b2d] group-hover:bg-[#1d3b2d] group-hover:text-[#f8f6f1]">
+        {/* Oversized soft watermark monogram */}
+        <span
+          aria-hidden="true"
+          className="pointer-events-none absolute -bottom-4 right-2 select-none font-display text-[84px] font-semibold leading-none text-[#d96b27]/[0.09] transition-transform duration-500 group-hover:scale-105 group-hover:text-[#d96b27]/[0.14]"
+        >
           {monogram}
-        </div>
-        <span className="border border-[#e2ddd3] bg-[#f8f6f1] px-2.5 py-1 text-[10px] font-medium uppercase tracking-[0.16em] text-[#9b7e58]">
-          {brand.origin}
         </span>
+
+        {/* Top row: Origin tag */}
+        <div className="relative z-10 flex items-center justify-between">
+          <span className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#b85418]">
+            <span className="h-1.5 w-1.5 rounded-full bg-[#d96b27]" />
+            {brand.origin}
+          </span>
+          <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-[#4a586e]/80">
+            {String(brand.productCount).padStart(2, "0")}{" "}
+            {brand.productCount === 1 ? "Item" : "Items"}
+          </span>
+        </div>
+
+        {/* Centerpiece Luxury Emblem + Brand Name */}
+        <div className="relative z-10 flex items-center gap-3.5">
+          <div className="flex h-11 w-11 shrink-0 items-center justify-center border border-[#d96b27]/40 bg-[#ffffff] font-mono text-xs font-semibold tracking-[0.14em] text-[#0b192c] shadow-xs transition-all duration-300 group-hover:border-[#d96b27] group-hover:bg-[#d96b27] group-hover:text-[#ffffff]">
+            {monogram}
+          </div>
+          <h3 className="truncate font-display text-[26px] font-semibold leading-none tracking-tight text-[#0b192c] transition-colors group-hover:text-[#b85418]">
+            {brand.name}
+          </h3>
+        </div>
       </div>
 
-      {/* Brand Wordmark & Specialty */}
-      <div className="mt-6">
-        <h3 className="font-display text-[26px] font-semibold leading-tight tracking-tight text-[#1a1b18] transition-colors group-hover:text-[#1d3b2d]">
-          {brand.name}
-        </h3>
-        <p className="mt-2 line-clamp-2 text-xs leading-relaxed text-[#555650]">
+      {/* Bottom Pure-White Specification & Action Area */}
+      <div className="flex flex-1 flex-col justify-between p-5">
+        <p className="line-clamp-2 text-xs leading-relaxed text-[#4a586e]">
           {brand.specialty}
         </p>
-      </div>
 
-      {/* Architectural Footer Row */}
-      <div className="mt-6 flex items-center justify-between border-t border-[#efece4] pt-4">
-        <span className="font-mono text-[11px] font-medium text-[#555650]">
-          {brand.productCount}{" "}
-          {brand.productCount === 1 ? "Product" : "Products"}
-        </span>
-        <span className="inline-flex items-center gap-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#1d3b2d]">
-          Explore
-          <ArrowUpRight className="h-3.5 w-3.5 text-[#9b7e58] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-        </span>
+        <div className="mt-5 flex items-center justify-between border-t border-[#f1ece4] pt-3.5">
+          <span className="text-[10px] font-medium uppercase tracking-[0.18em] text-[#4a586e]">
+            Official Collection
+          </span>
+          <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#0b192c] transition-colors group-hover:text-[#d96b27]">
+            Explore
+            <span className="flex h-6 w-6 items-center justify-center border border-[#e6dfd6] bg-[#faf7f2] text-[#d96b27] transition-all duration-300 group-hover:border-[#d96b27] group-hover:bg-[#d96b27] group-hover:text-[#ffffff]">
+              <ArrowUpRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+            </span>
+          </span>
+        </div>
       </div>
     </Link>
   );

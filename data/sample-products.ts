@@ -27,7 +27,7 @@ const CORE_SAMPLE_PRODUCTS: Product[] = [
       "Minimalist two-hole wall-mounted basin mixer with PVD brushed warm bronze finish and SilkMove ceramic cartridge.",
     description:
       "Engineered for contemporary architectural washrooms, the Essence Concealed Basin Mixer pairs a slender 183mm spout with precision temperature control. Finished in scratch-resistant PVD brushed bronze for lasting durability in residential and hospitality installations.",
-    images: ["/images/cat-sanitaryware.jpg", "/images/cat-bathroom-acc.jpg"],
+    images: ["/images/cat-sanitaryware.webp", "/images/cat-bathroom-acc.webp"],
     specifications: [
       { label: "Mounting Type", value: "Wall-mounted concealed (2-hole)" },
       { label: "Spout Projection", value: "183 mm" },
@@ -79,7 +79,7 @@ const CORE_SAMPLE_PRODUCTS: Product[] = [
       "Thin-rim vitreous china vessel basin with silk-matte anti-stain glaze for refined residential and boutique hotel interiors.",
     description:
       "Crafted from high-density vitreous china with an ultra-slim 6mm architectural rim, the Monolith Countertop Washbasin delivers crisp geometry and effortless maintenance. Compatible with wall-mounted or tall deck-mounted basin mixers.",
-    images: ["/images/cat-sanitaryware.jpg", "/images/hero-architecture.jpg"],
+    images: ["/images/cat-sanitaryware.webp", "/images/hero-architecture.webp"],
     specifications: [
       { label: "Dimensions", value: "580 × 380 × 145 mm" },
       { label: "Rim Thickness", value: "6 mm fine-edge ceramic" },
@@ -124,7 +124,7 @@ const CORE_SAMPLE_PRODUCTS: Product[] = [
       "Self-supporting powder-coated steel installation frame with dual-flush concealed cistern rated up to 400 kg.",
     description:
       "Industry-standard concealed cistern system engineered for drywall and masonry partitions. Features insulated anti-condensation tank, whisper-quiet fill valve, and tool-free front service access behind the actuator plate.",
-    images: ["/images/cat-sanitaryware.jpg", "/images/cat-plumbing.jpg"],
+    images: ["/images/cat-sanitaryware.webp", "/images/cat-plumbing.webp"],
     specifications: [
       { label: "Frame Height", value: "1120 mm (Standard)" },
       { label: "Load Capacity", value: "400 kg static load tested" },
@@ -168,7 +168,7 @@ const CORE_SAMPLE_PRODUCTS: Product[] = [
       "Heavy-duty sprung lever handle on concealed 5mm slimline rose, tested to EN 1906 Grade 4 commercial usage.",
     description:
       "Precision-machined from solid brass bar stock, the Linear Lever Set brings tactile weight and clean architectural lines to timber and acoustic doors. Supplied complete with concealed fixings, 8mm spindle, and matching escutcheons.",
-    images: ["/images/cat-hardware.jpg"],
+    images: ["/images/cat-hardware.webp"],
     specifications: [
       { label: "Usage Class", value: "EN 1906 Grade 4 (Heavy Commercial)" },
       { label: "Base Material", value: "Solid Brass" },
@@ -217,7 +217,7 @@ const CORE_SAMPLE_PRODUCTS: Product[] = [
       "Flush-mounted concealed hinge supporting up to 120 kg per pair with independent 3-axis micro-adjustment.",
     description:
       "Designed for flush architectural door frames where visible knuckles disrupt the wall plane. Features maintenance-free slide bearings and ±3 mm horizontal, vertical, and depth alignment without removing the door leaf.",
-    images: ["/images/cat-hardware.jpg"],
+    images: ["/images/cat-hardware.webp"],
     specifications: [
       { label: "Load Capacity", value: "120 kg (with 2 hinges)" },
       { label: "Opening Angle", value: "180°" },
@@ -259,7 +259,7 @@ const CORE_SAMPLE_PRODUCTS: Product[] = [
       "CE-marked DIN standard 60mm backset mortise lockcase with anti-rattle latch and hardened steel deadbolt.",
     description:
       "Built for commercial corridors, offices, and luxury residences requiring smooth latch action and certified fire-door compliance. Reversible latch bolt allows quick left- or right-hand installation.",
-    images: ["/images/cat-hardware.jpg"],
+    images: ["/images/cat-hardware.webp"],
     specifications: [
       { label: "Standard", value: "EN 12209 Certified, CE Marked" },
       { label: "Backset", value: "60 mm" },
@@ -303,7 +303,7 @@ const CORE_SAMPLE_PRODUCTS: Product[] = [
       "Rectified full-body porcelain slab replicating vein-cut Roman travertine with a soft honed R10 finish.",
     description:
       "Combines the organic warmth of natural limestone with the zero-porosity performance of high-fired porcelain. Precision rectified edges allow minimal 1.5 mm grout joints for seamless residential floors and feature walls.",
-    images: ["/images/cat-tiles.jpg", "/images/hero-architecture.jpg"],
+    images: ["/images/cat-tiles.webp", "/images/hero-architecture.webp"],
     specifications: [
       { label: "Dimensions", value: "1200 × 600 × 9.5 mm" },
       { label: "Edge Type", value: "Rectified" },
@@ -348,7 +348,7 @@ const CORE_SAMPLE_PRODUCTS: Product[] = [
       "High-load 20mm porcelain landscape paver with R11 anti-slip texture for terraces, pool surrounds, and courtyards.",
     description:
       "Engineered for dry-laid installation on gravel, grass, or adjustable pedestals, as well as conventional adhesive bedding. Frost-proof, stain-resistant, and fade-proof under intense UV exposure.",
-    images: ["/images/cat-tiles.jpg"],
+    images: ["/images/cat-tiles.webp"],
     specifications: [
       { label: "Dimensions", value: "600 × 600 × 20 mm" },
       { label: "Slip Resistance", value: "R11 (Wet & Exterior Rated)" },
@@ -392,7 +392,7 @@ const CORE_SAMPLE_PRODUCTS: Product[] = [
       "Precision CW617N forged brass manifold with individual quarter-turn isolation valves and color-coded indices.",
     description:
       "Centralizes hot and cold potable water distribution for apartments and villas, minimizing concealed joints and enabling individual fixture isolation without disrupting the rest of the building.",
-    images: ["/images/cat-plumbing.jpg"],
+    images: ["/images/cat-plumbing.webp"],
     specifications: [
       { label: "Body Material", value: "CW617N Forged Brass (Nickel Plated)" },
       { label: "Main Inlet", value: "1\" BSP Female / Male" },
@@ -440,7 +440,7 @@ const CORE_SAMPLE_PRODUCTS: Product[] = [
       "High-density PP-MD acoustic soil and waste pipe engineered to reduce flow noise in multi-storey buildings.",
     description:
       "Push-fit socketed drainage pipe with EPDM sealing rings, formulated with mineral reinforcement to dampen airborne and structure-borne hydraulic noise in residential towers and hotels.",
-    images: ["/images/cat-plumbing.jpg"],
+    images: ["/images/cat-plumbing.webp"],
     specifications: [
       { label: "Material", value: "Mineral-Reinforced Polypropylene (PP-MD)" },
       { label: "Acoustic Performance", value: "14 dB(A) @ 2 L/s (DIN 4109)" },
@@ -484,7 +484,7 @@ const CORE_SAMPLE_PRODUCTS: Product[] = [
       "Frameless ultra-slim 2-gang architectural rocker switch with soft-touch mechanism and concealed screw grid.",
     description:
       "Designed to sit nearly flush with plaster and stone wall finishes, this modular wiring accessory range combines crisp tactile switching with BS/IEC certified safety shutters and silver-alloy contacts.",
-    images: ["/images/cat-electricals.jpg"],
+    images: ["/images/cat-electricals.webp"],
     specifications: [
       { label: "Rated Current", value: "16 AX / 250V AC" },
       { label: "Plate Profile", value: "4.5 mm ultra-slim architectural edge" },
@@ -532,7 +532,7 @@ const CORE_SAMPLE_PRODUCTS: Product[] = [
       "CRI 95+ warm architectural recessed downlight with UGR < 16 darklight reflector and flicker-free driver.",
     description:
       "Precision die-cast aluminum housing engineered for quiet ceilings in luxury homes, galleries, and executive offices. Deep optical shielding eliminates direct glare while rendering natural stone and timber tones accurately.",
-    images: ["/images/cat-electricals.jpg"],
+    images: ["/images/cat-electricals.webp"],
     specifications: [
       { label: "Power / Output", value: "12W / 1080 lm" },
       { label: "Color Rendering", value: "CRI ≥ 95 (R9 > 80)" },
@@ -577,7 +577,7 @@ const CORE_SAMPLE_PRODUCTS: Product[] = [
       "High-torque 110 Nm cordless brushless hammer drill with full-metal chuck and KickBack Control.",
     description:
       "Built for demanding structural timber, steel, and masonry applications. Powered by a high-efficiency brushless motor with electronic motor protection, precision clutch, and auxiliary side handle.",
-    images: ["/images/cat-power-tools.jpg"],
+    images: ["/images/cat-power-tools.webp"],
     specifications: [
       { label: "Battery Voltage", value: "18V Li-Ion Platform" },
       { label: "Max Torque (Hard / Soft)", value: "110 / 47 Nm" },
@@ -617,7 +617,7 @@ const CORE_SAMPLE_PRODUCTS: Product[] = [
       "High-visibility green laser projecting three 360° planes for simultaneous horizontal and vertical alignment.",
     description:
       "Ideal for tile layout, suspended ceilings, partition framing, and millwork installation. Delivers up to 4× better visibility than red beams in bright interior daylight, with ±0.2 mm/m leveling accuracy.",
-    images: ["/images/cat-power-tools.jpg"],
+    images: ["/images/cat-power-tools.webp"],
     specifications: [
       { label: "Laser Diode", value: "Green Beam (500–540 nm, Class 2)" },
       { label: "Working Range", value: "30 m (120 m with receiver)" },
@@ -654,7 +654,7 @@ const CORE_SAMPLE_PRODUCTS: Product[] = [
       "C2TES1 polymer-modified cementitious adhesive with no vertical slip and extended open time for porcelain slabs.",
     description:
       "High-performance deformable adhesive formulated specifically for large-format porcelain slabs, natural stone, and exterior facades. Low-dust technology improves jobsite air quality while permitting adhesive beds up to 15 mm.",
-    images: ["/images/cat-chemicals.jpg"],
+    images: ["/images/cat-chemicals.webp"],
     specifications: [
       { label: "Classification", value: "EN 12004 — C2TES1" },
       { label: "Bed Thickness", value: "Up to 15 mm" },
@@ -697,7 +697,7 @@ const CORE_SAMPLE_PRODUCTS: Product[] = [
       "Crack-bridging flexible cementitious membrane for wet areas, balconies, swimming pools, and water tanks.",
     description:
       "Two-component high-elasticity waterproofing mortar applied by brush or roller. Maintains flexibility even at sub-zero temperatures and resists UV rays, chlorides, and carbonation.",
-    images: ["/images/cat-chemicals.jpg"],
+    images: ["/images/cat-chemicals.webp"],
     specifications: [
       { label: "Compliance", value: "EN 14891 / EN 1504-2" },
       { label: "Crack-Bridging", value: "> 2 mm" },
@@ -734,7 +734,7 @@ const CORE_SAMPLE_PRODUCTS: Product[] = [
       "Ultra-low VOC washable matte architectural wall coating with superior color accuracy and stain resistance.",
     description:
       "Engineered for high-traffic architectural interiors that demand a refined, non-reflective matte finish without sacrificing washability. Virtually odor-free with certified indoor air quality compliance.",
-    images: ["/images/cat-paints.jpg"],
+    images: ["/images/cat-paints.webp"],
     specifications: [
       { label: "Finish", value: "Architectural Rich Matte" },
       { label: "VOC Content", value: "Ultra-Low VOC (< 10 g/L)" },
@@ -776,7 +776,7 @@ const CORE_SAMPLE_PRODUCTS: Product[] = [
       "Breathable mineral-based decorative coating delivering authentic plaster depth and organic tonal movement.",
     description:
       "Formulated with natural mineral pigments to create tactile, matte architectural surfaces reminiscent of hand-troweled Mediterranean limestone. Ideal for feature walls, lobbies, and hospitality suites.",
-    images: ["/images/cat-paints.jpg", "/images/hero-architecture.jpg"],
+    images: ["/images/cat-paints.webp", "/images/hero-architecture.webp"],
     specifications: [
       { label: "Finish", value: "Natural Mineral Matte Texture" },
       { label: "Application Tool", value: "Wide natural-bristle limewash brush" },
@@ -819,7 +819,7 @@ const CORE_SAMPLE_PRODUCTS: Product[] = [
       "Solid brass wall-mounted towel bar with concealed rosettes and corrosion-resistant brushed warm bronze finish.",
     description:
       "Designed to pair seamlessly with PVD bronze sanitaryware and architectural ironmongery. Concealed mounting plate ensures clean visual lines against stone, porcelain, or microcement walls.",
-    images: ["/images/cat-bathroom-acc.jpg", "/images/cat-sanitaryware.jpg"],
+    images: ["/images/cat-bathroom-acc.webp", "/images/cat-sanitaryware.webp"],
     specifications: [
       { label: "Length", value: "600 mm (Usable 554 mm)" },
       { label: "Material", value: "Solid Brass" },
@@ -862,7 +862,7 @@ const CORE_SAMPLE_PRODUCTS: Product[] = [
       "Coordinated hospitality-grade frosted glass dispenser and solid brass robe hook in PVD brushed bronze.",
     description:
       "Eliminates countertop clutter while maintaining architectural continuity across residential master baths and hotel suites. Features anti-theft concealed lock screw and smooth pump mechanism.",
-    images: ["/images/cat-bathroom-acc.jpg"],
+    images: ["/images/cat-bathroom-acc.webp"],
     specifications: [
       { label: "Dispenser Capacity", value: "160 ml" },
       { label: "Vessel Material", value: "Acid-Etched Frosted Glass" },
@@ -905,7 +905,7 @@ const CORE_SAMPLE_PRODUCTS: Product[] = [
       "EN 397 / EN 12492 certified climbing-style site helmet with 6-point ratchet suspension and UV indicator.",
     description:
       "Engineered for commercial construction sites and work-at-height operations. Features pressure-diffusion ratchet harness for all-day comfort, magnetic chinstrap buckle, and integrated accessory slots for visors and earmuffs.",
-    images: ["/images/cat-safety.jpg"],
+    images: ["/images/cat-safety.webp"],
     specifications: [
       { label: "Certification", value: "EN 397 & EN 12492 Dual-Mode" },
       { label: "Shell Material", value: "UV-Stabilized ABS" },
@@ -947,7 +947,7 @@ const CORE_SAMPLE_PRODUCTS: Product[] = [
       "EN 388 Cut Level D breathable HPPE liner gloves with micro-foam nitrile grip for glass, metal, and masonry handling.",
     description:
       "Balances high cut and abrasion resistance with tactile fingertip dexterity for handling sharp porcelain slabs, sheet metal, and architectural hardware on active project sites.",
-    images: ["/images/cat-safety.jpg"],
+    images: ["/images/cat-safety.webp"],
     specifications: [
       { label: "Standard", value: "EN 388:2016 (4X43D)" },
       { label: "Liner", value: "15-Gauge Breathable HPPE / Steel Fiber" },
@@ -972,7 +972,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
   ...CORE_SAMPLE_PRODUCTS,
   ...STG_EXTENDED_PRODUCTS,
 ].map((product) => {
-  const uniquePrimary = `/images/products/${product.slug}.jpg`;
+  const uniquePrimary = `/images/products/${product.slug}.webp`;
   return {
     ...product,
     images: [

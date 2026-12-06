@@ -83,7 +83,7 @@ export function CatalogueBrowser({
     <div className="space-y-8">
       {/* Category Filter */}
       <div>
-        <h3 className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#9b7e58]">
+        <h3 className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#d96b27]">
           Category
         </h3>
         <ul className="mt-3.5 space-y-1.5">
@@ -93,8 +93,8 @@ export function CatalogueBrowser({
               onClick={() => updateParams({ category: "" })}
               className={`flex w-full items-center justify-between px-2.5 py-2 text-left text-sm transition-colors cursor-pointer ${
                 !activeCategory
-                  ? "bg-[#1d3b2d] font-medium text-[#f8f6f1]"
-                  : "text-[#1a1b18] hover:bg-[#efece4]"
+                  ? "bg-[#102a4c] font-medium text-[#f7f8fa]"
+                  : "text-[#0b192c] hover:bg-[#edf0f5]"
               }`}
             >
               <span>All Categories</span>
@@ -114,8 +114,8 @@ export function CatalogueBrowser({
                   }
                   className={`flex w-full items-center justify-between px-2.5 py-2 text-left text-sm transition-colors cursor-pointer ${
                     selected
-                      ? "bg-[#1d3b2d] font-medium text-[#f8f6f1]"
-                      : "text-[#1a1b18] hover:bg-[#efece4]"
+                      ? "bg-[#102a4c] font-medium text-[#f7f8fa]"
+                      : "text-[#0b192c] hover:bg-[#edf0f5]"
                   }`}
                 >
                   <span className="truncate pr-2">{cat.name}</span>
@@ -130,8 +130,8 @@ export function CatalogueBrowser({
       </div>
 
       {/* Brand Filter */}
-      <div className="border-t border-[#e2ddd3] pt-7">
-        <h3 className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#9b7e58]">
+      <div className="border-t border-[#dce2ec] pt-7">
+        <h3 className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#d96b27]">
           Brand
         </h3>
         <ul className="mt-3.5 space-y-1.5">
@@ -141,8 +141,8 @@ export function CatalogueBrowser({
               onClick={() => updateParams({ brand: "" })}
               className={`flex w-full items-center justify-between px-2.5 py-2 text-left text-sm transition-colors cursor-pointer ${
                 !activeBrand
-                  ? "bg-[#1d3b2d] font-medium text-[#f8f6f1]"
-                  : "text-[#1a1b18] hover:bg-[#efece4]"
+                  ? "bg-[#102a4c] font-medium text-[#f7f8fa]"
+                  : "text-[#0b192c] hover:bg-[#edf0f5]"
               }`}
             >
               <span>All Brands</span>
@@ -159,8 +159,8 @@ export function CatalogueBrowser({
                   }
                   className={`flex w-full items-center justify-between px-2.5 py-2 text-left text-sm transition-colors cursor-pointer ${
                     selected
-                      ? "bg-[#1d3b2d] font-medium text-[#f8f6f1]"
-                      : "text-[#1a1b18] hover:bg-[#efece4]"
+                      ? "bg-[#102a4c] font-medium text-[#f7f8fa]"
+                      : "text-[#0b192c] hover:bg-[#edf0f5]"
                   }`}
                 >
                   <span>{brand.name}</span>
@@ -175,11 +175,11 @@ export function CatalogueBrowser({
       </div>
 
       {hasActiveFilters && (
-        <div className="border-t border-[#e2ddd3] pt-6">
+        <div className="border-t border-[#dce2ec] pt-6">
           <button
             type="button"
             onClick={clearAllFilters}
-            className="flex w-full items-center justify-center gap-2 border border-[#1a1b18] px-4 py-2.5 text-xs font-medium uppercase tracking-[0.14em] text-[#1a1b18] transition-colors hover:bg-[#1a1b18] hover:text-[#f8f6f1] cursor-pointer"
+            className="flex w-full items-center justify-center gap-2 border border-[#0b192c] px-4 py-2.5 text-xs font-medium uppercase tracking-[0.14em] text-[#0b192c] transition-colors hover:bg-[#0b192c] hover:text-[#f7f8fa] cursor-pointer"
           >
             <RotateCcw className="h-3.5 w-3.5" />
             Clear All Filters
@@ -193,7 +193,7 @@ export function CatalogueBrowser({
     <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
       {/* Desktop Sidebar */}
       <aside className="hidden lg:col-span-3 lg:block">
-        <div className="sticky top-36 border border-[#e2ddd3] bg-[#ffffff] p-6">
+        <div className="sticky top-36 border border-[#dce2ec] bg-[#ffffff] p-6">
           {filterPanelContent}
         </div>
       </aside>
@@ -201,17 +201,17 @@ export function CatalogueBrowser({
       {/* Main Content */}
       <div className="lg:col-span-9">
         {/* Toolbar */}
-        <div className="mb-6 flex flex-col gap-3 border border-[#e2ddd3] bg-[#ffffff] p-4 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mb-6 flex flex-col gap-3 border border-[#dce2ec] bg-[#ffffff] p-4 sm:flex-row sm:items-center sm:justify-between">
           {/* Search Input */}
           <div className="relative flex-1">
-            <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#555650]" />
+            <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#4a586e]" />
             <input
               type="search"
               value={activeQuery}
               onChange={(e) => updateParams({ q: e.target.value })}
               placeholder="Search by product name, brand, specification, or SKU..."
               aria-label="Search products"
-              className="w-full border border-[#e2ddd3] bg-[#f8f6f1] py-2.5 pl-10 pr-4 text-sm text-[#1a1b18] placeholder:text-[#555650]/70 focus:border-[#1d3b2d] focus:bg-[#ffffff] focus:outline-none"
+              className="w-full border border-[#dce2ec] bg-[#f7f8fa] py-2.5 pl-10 pr-4 text-sm text-[#0b192c] placeholder:text-[#4a586e]/70 focus:border-[#102a4c] focus:bg-[#ffffff] focus:outline-none"
             />
           </div>
 
@@ -220,7 +220,7 @@ export function CatalogueBrowser({
             <button
               type="button"
               onClick={() => setMobileFiltersOpen((prev) => !prev)}
-              className="inline-flex items-center gap-2 border border-[#e2ddd3] bg-[#f8f6f1] px-3.5 py-2.5 text-xs font-medium uppercase tracking-[0.12em] text-[#1a1b18] lg:hidden cursor-pointer"
+              className="inline-flex items-center gap-2 border border-[#dce2ec] bg-[#f7f8fa] px-3.5 py-2.5 text-xs font-medium uppercase tracking-[0.12em] text-[#0b192c] lg:hidden cursor-pointer"
             >
               <SlidersHorizontal className="h-3.5 w-3.5" />
               Filters
@@ -228,7 +228,7 @@ export function CatalogueBrowser({
 
             {/* Sort Select */}
             <div className="relative inline-flex items-center">
-              <ArrowUpDown className="pointer-events-none absolute left-3 h-3.5 w-3.5 text-[#555650]" />
+              <ArrowUpDown className="pointer-events-none absolute left-3 h-3.5 w-3.5 text-[#4a586e]" />
               <label htmlFor="catalogue-sort" className="sr-only">
                 Sort products
               </label>
@@ -236,7 +236,7 @@ export function CatalogueBrowser({
                 id="catalogue-sort"
                 value={activeSort}
                 onChange={(e) => updateParams({ sort: e.target.value })}
-                className="border border-[#e2ddd3] bg-[#f8f6f1] py-2.5 pl-9 pr-8 text-xs font-medium uppercase tracking-[0.1em] text-[#1a1b18] focus:border-[#1d3b2d] focus:outline-none cursor-pointer"
+                className="border border-[#dce2ec] bg-[#f7f8fa] py-2.5 pl-9 pr-8 text-xs font-medium uppercase tracking-[0.1em] text-[#0b192c] focus:border-[#102a4c] focus:outline-none cursor-pointer"
               >
                 <option value="featured">Featured First</option>
                 <option value="name-asc">Name: A to Z</option>
@@ -249,15 +249,15 @@ export function CatalogueBrowser({
 
         {/* Mobile Filters Collapsible */}
         {mobileFiltersOpen && (
-          <div className="mb-6 border border-[#e2ddd3] bg-[#ffffff] p-5 lg:hidden">
-            <div className="mb-4 flex items-center justify-between border-b border-[#e2ddd3] pb-3">
-              <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#1a1b18]">
+          <div className="mb-6 border border-[#dce2ec] bg-[#ffffff] p-5 lg:hidden">
+            <div className="mb-4 flex items-center justify-between border-b border-[#dce2ec] pb-3">
+              <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#0b192c]">
                 Filter Catalogue
               </span>
               <button
                 type="button"
                 onClick={() => setMobileFiltersOpen(false)}
-                className="p-1 text-[#555650] cursor-pointer"
+                className="p-1 text-[#4a586e] cursor-pointer"
                 aria-label="Close filters"
               >
                 <X className="h-4 w-4" />
@@ -269,13 +269,13 @@ export function CatalogueBrowser({
 
         {/* Active Filter Summary Row */}
         <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
-          <p className="text-sm text-[#555650]">
+          <p className="text-sm text-[#4a586e]">
             Showing{" "}
-            <span className="font-mono font-semibold text-[#1a1b18]">
+            <span className="font-mono font-semibold text-[#0b192c]">
               {filteredProducts.length}
             </span>{" "}
             of{" "}
-            <span className="font-mono text-[#1a1b18]">{products.length}</span>{" "}
+            <span className="font-mono text-[#0b192c]">{products.length}</span>{" "}
             demonstration products
           </p>
 
@@ -285,7 +285,7 @@ export function CatalogueBrowser({
                 <button
                   type="button"
                   onClick={() => updateParams({ q: "" })}
-                  className="inline-flex items-center gap-1.5 border border-[#e2ddd3] bg-[#ffffff] px-2.5 py-1 text-xs text-[#1a1b18] hover:border-[#1a1b18] cursor-pointer"
+                  className="inline-flex items-center gap-1.5 border border-[#dce2ec] bg-[#ffffff] px-2.5 py-1 text-xs text-[#0b192c] hover:border-[#0b192c] cursor-pointer"
                 >
                   Query: &ldquo;{activeQuery}&rdquo;
                   <X className="h-3 w-3" />
@@ -295,7 +295,7 @@ export function CatalogueBrowser({
                 <button
                   type="button"
                   onClick={() => updateParams({ category: "" })}
-                  className="inline-flex items-center gap-1.5 border border-[#e2ddd3] bg-[#ffffff] px-2.5 py-1 text-xs text-[#1a1b18] hover:border-[#1a1b18] cursor-pointer"
+                  className="inline-flex items-center gap-1.5 border border-[#dce2ec] bg-[#ffffff] px-2.5 py-1 text-xs text-[#0b192c] hover:border-[#0b192c] cursor-pointer"
                 >
                   {activeCategoryObj.name}
                   <X className="h-3 w-3" />
@@ -305,7 +305,7 @@ export function CatalogueBrowser({
                 <button
                   type="button"
                   onClick={() => updateParams({ brand: "" })}
-                  className="inline-flex items-center gap-1.5 border border-[#e2ddd3] bg-[#ffffff] px-2.5 py-1 text-xs text-[#1a1b18] hover:border-[#1a1b18] cursor-pointer"
+                  className="inline-flex items-center gap-1.5 border border-[#dce2ec] bg-[#ffffff] px-2.5 py-1 text-xs text-[#0b192c] hover:border-[#0b192c] cursor-pointer"
                 >
                   {activeBrandObj.name}
                   <X className="h-3 w-3" />
@@ -314,7 +314,7 @@ export function CatalogueBrowser({
               <button
                 type="button"
                 onClick={clearAllFilters}
-                className="text-xs font-medium text-[#1d3b2d] underline underline-offset-4 hover:text-[#142b20] cursor-pointer"
+                className="text-xs font-medium text-[#102a4c] underline underline-offset-4 hover:text-[#0a1d36] cursor-pointer"
               >
                 Clear filters
               </button>
@@ -324,21 +324,21 @@ export function CatalogueBrowser({
 
         {/* Results Grid or Empty State */}
         {filteredProducts.length === 0 ? (
-          <div className="border border-[#e2ddd3] bg-[#ffffff] px-6 py-16 text-center">
-            <p className="text-xs font-medium uppercase tracking-[0.2em] text-[#9b7e58]">
+          <div className="border border-[#dce2ec] bg-[#ffffff] px-6 py-16 text-center">
+            <p className="text-xs font-medium uppercase tracking-[0.2em] text-[#d96b27]">
               No Matching Products
             </p>
-            <h2 className="mt-2 font-display text-2xl font-medium text-[#1a1b18]">
+            <h2 className="mt-2 font-display text-2xl font-medium text-[#0b192c]">
               We couldn&rsquo;t find materials matching those filters.
             </h2>
-            <p className="mx-auto mt-2 max-w-md text-sm text-[#555650]">
+            <p className="mx-auto mt-2 max-w-md text-sm text-[#4a586e]">
               Try adjusting your search keywords, clearing active category or
               brand filters, or contact our trade desk for custom sourcing.
             </p>
             <button
               type="button"
               onClick={clearAllFilters}
-              className="mt-6 inline-flex items-center gap-2 bg-[#1d3b2d] px-5 py-2.5 text-xs font-medium uppercase tracking-[0.14em] text-[#f8f6f1] transition-colors hover:bg-[#142b20] cursor-pointer"
+              className="mt-6 inline-flex items-center gap-2 bg-[#102a4c] px-5 py-2.5 text-xs font-medium uppercase tracking-[0.14em] text-[#f7f8fa] transition-colors hover:bg-[#0a1d36] cursor-pointer"
             >
               <RotateCcw className="h-3.5 w-3.5" />
               Reset Catalogue Filters
@@ -347,7 +347,7 @@ export function CatalogueBrowser({
         ) : (
           <>
             <div className="mb-3 flex items-center justify-between sm:hidden">
-              <span className="text-[11px] font-medium uppercase tracking-[0.14em] text-[#555650]">
+              <span className="text-[11px] font-medium uppercase tracking-[0.14em] text-[#4a586e]">
                 Slide left to browse →
               </span>
             </div>

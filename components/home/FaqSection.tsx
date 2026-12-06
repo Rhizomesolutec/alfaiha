@@ -46,34 +46,34 @@ export function FaqSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="border-t border-[#e2ddd3] bg-[#f8f6f1]">
+    <section className="border-t border-[#dce2ec] bg-[#f7f8fa]">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:py-24">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-14">
           {/* Left Sticky Header Column */}
           <div className="lg:col-span-5">
             <div className="lg:sticky lg:top-32">
-              <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#9b7e58]">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#d96b27]">
                 Everything You Need to Know About
               </p>
-              <h2 className="mt-2 font-display text-3xl font-medium leading-tight text-[#1a1b18] sm:text-4xl">
+              <h2 className="mt-2 font-display text-3xl font-medium leading-tight text-[#0b192c] sm:text-4xl">
                 Everything You Need to Know About ALFAIHA
               </h2>
-              <p className="mt-4 text-sm leading-relaxed text-[#555650]">
+              <p className="mt-4 text-sm leading-relaxed text-[#4a586e]">
                 Clear answers on our quotation workflow, project supply,
                 technical submittals, and showroom consultations.
               </p>
 
-              <div className="mt-7 border border-[#e2ddd3] bg-[#ffffff] p-6">
-                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#1a1b18]">
+              <div className="mt-7 border border-[#dce2ec] bg-[#ffffff] p-6">
+                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#0b192c]">
                   Need project-specific guidance?
                 </p>
-                <p className="mt-2 text-xs leading-relaxed text-[#555650]">
+                <p className="mt-2 text-xs leading-relaxed text-[#4a586e]">
                   Our trade specialists can assist with custom material sourcing
                   and BOQ quotations.
                 </p>
                 <Link
                   href="/enquiry"
-                  className="mt-4 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#1d3b2d] hover:underline"
+                  className="mt-4 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#102a4c] hover:underline"
                 >
                   Submit a Quotation Enquiry
                   <ArrowRight className="h-3.5 w-3.5" />
@@ -84,7 +84,7 @@ export function FaqSection() {
 
           {/* Right Accordion Column */}
           <div className="lg:col-span-7">
-            <div className="divide-y divide-[#e2ddd3] border border-[#e2ddd3] bg-[#ffffff]">
+            <div className="divide-y divide-[#dce2ec] border border-[#dce2ec] bg-[#ffffff]">
               {FAQ_ITEMS.map((item, idx) => {
                 const isOpen = openIndex === idx;
                 return (
@@ -93,17 +93,17 @@ export function FaqSection() {
                       type="button"
                       onClick={() => setOpenIndex(isOpen ? null : idx)}
                       aria-expanded={isOpen}
-                      className="flex w-full items-center justify-between gap-4 px-5 py-5 text-left transition-colors hover:bg-[#f8f6f1]/70 sm:px-6 cursor-pointer"
+                      className="flex w-full items-center justify-between gap-4 px-5 py-5 text-left transition-colors hover:bg-[#f7f8fa]/70 sm:px-6 cursor-pointer"
                     >
-                      <span className="text-sm font-semibold leading-snug text-[#1a1b18] sm:text-[15px]">
+                      <span className="text-sm font-semibold leading-snug text-[#0b192c] sm:text-[15px]">
                         {item.question}
                       </span>
                       <span
                         aria-hidden="true"
                         className={`flex h-7 w-7 shrink-0 items-center justify-center border transition-colors ${
                           isOpen
-                            ? "border-[#1d3b2d] bg-[#1d3b2d] text-[#f8f6f1]"
-                            : "border-[#e2ddd3] bg-[#f8f6f1] text-[#1a1b18]"
+                            ? "border-[#102a4c] bg-[#102a4c] text-[#f7f8fa]"
+                            : "border-[#dce2ec] bg-[#f7f8fa] text-[#0b192c]"
                         }`}
                       >
                         {isOpen ? (
@@ -115,7 +115,7 @@ export function FaqSection() {
                     </button>
 
                     {isOpen && (
-                      <div className="px-5 pb-5 pr-12 text-sm leading-relaxed text-[#555650] sm:px-6 sm:pb-6">
+                      <div className="px-5 pb-5 pr-12 text-sm leading-relaxed text-[#4a586e] sm:px-6 sm:pb-6">
                         {item.answer}
                       </div>
                     )}

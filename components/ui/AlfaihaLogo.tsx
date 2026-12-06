@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 
 interface AlfaihaLogoProps {
   variant?: "dark" | "light";
@@ -14,22 +15,23 @@ export function AlfaihaLogo({
   const isLight = variant === "light";
 
   return (
-    <span className={`inline-flex items-center gap-3 select-none ${className}`}>
-      {/* Minimal architectural monogram rule */}
-      <span
-        aria-hidden="true"
-        className={`inline-flex h-8 w-8 items-center justify-center border text-xs font-semibold tracking-widest ${
-          isLight
-            ? "border-[#f8f6f1]/35 text-[#f8f6f1]"
-            : "border-[#1d3b2d] bg-[#1d3b2d] text-[#f8f6f1]"
+    <span className={`inline-flex items-center gap-3.5 select-none ${className}`}>
+      {/* Official ALFAIHA transparent architectural logo — no background box */}
+      <Image
+        src="/images/alfaiha-logo.webp"
+        alt="ALFAIHA Logo"
+        width={96}
+        height={71}
+        priority
+        className={`h-12 w-auto shrink-0 object-contain transition-all duration-300 sm:h-14 ${
+          isLight ? "drop-shadow-[0_2px_10px_rgba(255,255,255,0.28)]" : ""
         }`}
-      >
-        AF
-      </span>
+      />
+
       <span className="flex flex-col leading-none">
         <span
-          className={`font-sans text-lg font-semibold tracking-[0.26em] ${
-            isLight ? "text-[#f8f6f1]" : "text-[#1a1b18]"
+          className={`font-sans text-lg font-semibold tracking-[0.26em] sm:text-xl ${
+            isLight ? "text-[#f7f8fa]" : "text-[#0b192c]"
           }`}
         >
           ALFAIHA
@@ -37,7 +39,7 @@ export function AlfaihaLogo({
         {showSubtitle && (
           <span
             className={`mt-1 text-[10px] font-medium uppercase tracking-[0.22em] ${
-              isLight ? "text-[#f8f6f1]/65" : "text-[#555650]"
+              isLight ? "text-[#f7f8fa]/75" : "text-[#4a586e]"
             }`}
           >
             Building Materials

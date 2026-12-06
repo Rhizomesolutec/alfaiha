@@ -1,18 +1,18 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f8f6f1;
+  --background: #f7f8fa;
   --surface: #ffffff;
-  --surface-muted: #efece4;
-  --border: #e2ddd3;
-  --border-strong: #cfc8ba;
-  --foreground: #1a1b18;
-  --foreground-muted: #555650;
-  --accent: #1d3b2d;
-  --accent-hover: #142b20;
-  --accent-foreground: #f8f6f1;
-  --bronze: #9b7e58;
-  --bronze-soft: #f4efe7;
+  --surface-muted: #edf0f5;
+  --border: #dce2ec;
+  --border-strong: #c2ccdc;
+  --foreground: #0b192c;
+  --foreground-muted: #4a586e;
+  --accent: #102a4c;
+  --accent-hover: #0a1d36;
+  --accent-foreground: #f7f8fa;
+  --bronze: #d96b27;
+  --bronze-soft: #fdf2e9;
 }
 
 @theme inline {
@@ -46,8 +46,8 @@ body {
 }
 
 ::selection {
-  background-color: #1d3b2d;
-  color: #f8f6f1;
+  background-color: #102a4c;
+  color: #f7f8fa;
 }
 
 /* Subtle architectural scrollbar */

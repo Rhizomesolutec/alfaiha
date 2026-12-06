@@ -102,7 +102,7 @@ export function EnquiryProvider({ children }: { children: React.ReactNode }) {
           brand: product.brand,
           category: product.category,
           sku,
-          image: product.images[0] ?? "/images/hero-architecture.jpg",
+          image: product.images[0] ?? "/images/hero-architecture.webp",
           variantLabel: variant?.label,
           priceLabel: product.priceLabel,
           quantity: safeQty,

@@ -42,22 +42,22 @@ export async function generateMetadata({
 
 function CategoryDetailFallback() {
   return (
-    <div className="bg-[#f8f6f1]">
-      <div className="border-b border-[#e2ddd3] bg-[#ffffff]">
+    <div className="bg-[#f7f8fa]">
+      <div className="border-b border-[#dce2ec] bg-[#ffffff]">
         <div className="mx-auto max-w-7xl px-4 py-4 sm:px-6">
-          <div className="h-4 w-48 animate-pulse bg-[#efece4]" />
+          <div className="h-4 w-48 animate-pulse bg-[#edf0f5]" />
         </div>
       </div>
-      <section className="border-b border-[#e2ddd3] bg-[#ffffff]">
+      <section className="border-b border-[#dce2ec] bg-[#ffffff]">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-4 py-12 sm:px-6 lg:grid-cols-12 lg:py-14">
           <div className="space-y-4 lg:col-span-7">
-            <div className="h-3 w-36 animate-pulse bg-[#efece4]" />
-            <div className="h-10 w-72 animate-pulse bg-[#efece4]" />
-            <div className="h-4 w-full max-w-xl animate-pulse bg-[#efece4]" />
-            <div className="h-4 w-3/4 max-w-lg animate-pulse bg-[#efece4]" />
+            <div className="h-3 w-36 animate-pulse bg-[#edf0f5]" />
+            <div className="h-10 w-72 animate-pulse bg-[#edf0f5]" />
+            <div className="h-4 w-full max-w-xl animate-pulse bg-[#edf0f5]" />
+            <div className="h-4 w-3/4 max-w-lg animate-pulse bg-[#edf0f5]" />
           </div>
           <div className="lg:col-span-5">
-            <div className="aspect-[4/3] w-full animate-pulse border border-[#e2ddd3] bg-[#efece4]" />
+            <div className="aspect-[4/3] w-full animate-pulse border border-[#dce2ec] bg-[#edf0f5]" />
           </div>
         </div>
       </section>
@@ -84,52 +84,52 @@ async function CategoryDetailContent({
   const allCategories = getCategoriesWithCounts();
 
   return (
-    <div className="bg-[#f8f6f1]">
+    <div className="bg-[#f7f8fa]">
       {/* Breadcrumb */}
-      <div className="border-b border-[#e2ddd3] bg-[#ffffff]">
+      <div className="border-b border-[#dce2ec] bg-[#ffffff]">
         <div className="mx-auto max-w-7xl px-4 py-4 sm:px-6">
           <nav
             aria-label="Breadcrumb"
-            className="flex items-center gap-2 text-xs text-[#555650]"
+            className="flex items-center gap-2 text-xs text-[#4a586e]"
           >
-            <Link href="/" className="hover:text-[#1a1b18]">
+            <Link href="/" className="hover:text-[#0b192c]">
               Home
             </Link>
             <ChevronRight className="h-3.5 w-3.5" />
-            <Link href="/categories" className="hover:text-[#1a1b18]">
+            <Link href="/categories" className="hover:text-[#0b192c]">
               Categories
             </Link>
             <ChevronRight className="h-3.5 w-3.5" />
-            <span className="font-medium text-[#1a1b18]">{category.name}</span>
+            <span className="font-medium text-[#0b192c]">{category.name}</span>
           </nav>
         </div>
       </div>
 
       {/* Category Hero */}
-      <section className="border-b border-[#e2ddd3] bg-[#ffffff]">
+      <section className="border-b border-[#dce2ec] bg-[#ffffff]">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-4 py-12 sm:px-6 lg:grid-cols-12 lg:py-14">
           <div className="lg:col-span-7">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#9b7e58]">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#d96b27]">
               Material Category · {products.length}{" "}
               {products.length === 1 ? "Product" : "Products"}
             </p>
-            <h1 className="mt-2 font-display text-3xl font-medium text-[#1a1b18] sm:text-5xl">
+            <h1 className="mt-2 font-display text-3xl font-medium text-[#0b192c] sm:text-5xl">
               {category.name}
             </h1>
-            <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#555650] sm:text-base">
+            <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#4a586e] sm:text-base">
               {category.description}
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <Link
                 href={`/products?category=${category.slug}`}
-                className="inline-flex items-center gap-2 bg-[#1d3b2d] px-5 py-2.5 text-xs font-medium uppercase tracking-[0.14em] text-[#f8f6f1] transition-colors hover:bg-[#142b20]"
+                className="inline-flex items-center gap-2 bg-[#102a4c] px-5 py-2.5 text-xs font-medium uppercase tracking-[0.14em] text-[#f7f8fa] transition-colors hover:bg-[#0a1d36]"
               >
                 Filter in Catalogue
                 <ArrowRight className="h-3.5 w-3.5" />
               </Link>
               <Link
                 href="/enquiry"
-                className="inline-flex items-center gap-2 border border-[#e2ddd3] bg-[#f8f6f1] px-5 py-2.5 text-xs font-medium uppercase tracking-[0.14em] text-[#1a1b18] transition-colors hover:border-[#1a1b18]"
+                className="inline-flex items-center gap-2 border border-[#dce2ec] bg-[#f7f8fa] px-5 py-2.5 text-xs font-medium uppercase tracking-[0.14em] text-[#0b192c] transition-colors hover:border-[#0b192c]"
               >
                 Request Custom Quote
               </Link>
@@ -137,7 +137,7 @@ async function CategoryDetailContent({
           </div>
 
           <div className="lg:col-span-5">
-            <div className="relative aspect-[4/3] w-full overflow-hidden border border-[#e2ddd3] bg-[#efece4]">
+            <div className="relative aspect-[4/3] w-full overflow-hidden border border-[#dce2ec] bg-[#edf0f5]">
               <Image
                 src={category.image}
                 alt={category.name}
@@ -154,17 +154,17 @@ async function CategoryDetailContent({
       {/* Products in Category */}
       <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:py-16">
         {products.length === 0 ? (
-          <div className="border border-[#e2ddd3] bg-[#ffffff] p-12 text-center">
-            <h2 className="font-display text-2xl font-medium text-[#1a1b18]">
+          <div className="border border-[#dce2ec] bg-[#ffffff] p-12 text-center">
+            <h2 className="font-display text-2xl font-medium text-[#0b192c]">
               Catalogue items coming soon
             </h2>
-            <p className="mt-2 text-sm text-[#555650]">
+            <p className="mt-2 text-sm text-[#4a586e]">
               Contact our trade desk directly for current {category.name}{" "}
               specifications and supply availability.
             </p>
             <Link
               href="/enquiry"
-              className="mt-6 inline-flex items-center gap-2 bg-[#1d3b2d] px-5 py-2.5 text-xs font-medium uppercase tracking-[0.14em] text-[#f8f6f1]"
+              className="mt-6 inline-flex items-center gap-2 bg-[#102a4c] px-5 py-2.5 text-xs font-medium uppercase tracking-[0.14em] text-[#f7f8fa]"
             >
               Submit Enquiry
             </Link>
@@ -172,7 +172,7 @@ async function CategoryDetailContent({
         ) : (
           <>
             <div className="mb-3 flex items-center justify-between sm:hidden">
-              <span className="text-[11px] font-medium uppercase tracking-[0.16em] text-[#555650]">
+              <span className="text-[11px] font-medium uppercase tracking-[0.16em] text-[#4a586e]">
                 {products.length} Products · Slide left →
               </span>
             </div>
@@ -190,9 +190,9 @@ async function CategoryDetailContent({
       </section>
 
       {/* Other Categories Strip */}
-      <section className="border-t border-[#e2ddd3] bg-[#ffffff]">
+      <section className="border-t border-[#dce2ec] bg-[#ffffff]">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#9b7e58]">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#d96b27]">
             Explore Other Divisions
           </p>
           <div className="mt-4 flex flex-wrap gap-2">
@@ -202,8 +202,8 @@ async function CategoryDetailContent({
                 href={`/categories/${cat.slug}`}
                 className={`border px-3.5 py-2 text-xs transition-colors ${
                   cat.slug === category.slug
-                    ? "border-[#1d3b2d] bg-[#1d3b2d] text-[#f8f6f1]"
-                    : "border-[#e2ddd3] bg-[#f8f6f1] text-[#1a1b18] hover:border-[#1d3b2d]"
+                    ? "border-[#102a4c] bg-[#102a4c] text-[#f7f8fa]"
+                    : "border-[#dce2ec] bg-[#f7f8fa] text-[#0b192c] hover:border-[#102a4c]"
                 }`}
               >
                 {cat.name}
